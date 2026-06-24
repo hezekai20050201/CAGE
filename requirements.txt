@@ -1,0 +1,11 @@
+# CAGE — Concept Algebra Generative Encoding
+# pip install -r requirements.txt
+# python -m spacy download en_core_web_sm
+
+openai>=1.14.0
+httpx<0.28
+pandas>=2.0.0
+tqdm>=4.65.0
+# spacy 3.8+ pulls typer>=0.12, which uses ``click.Choice[...]``; click<8.2 raises TypeError on import.
+click>=8.2,<9
+spacy>=3.7.0

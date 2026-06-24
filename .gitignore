@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Local environments / secrets
+.env
+.env.*
+venv/
+.venv/
+env/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts
+cache/
+prompts/
+results/single_*.json
+results/batch_*.json
+results/batch_*_results.csv
+
+# Allow shipped main-experiment evidence
+!results/full/
+!results/full/**
