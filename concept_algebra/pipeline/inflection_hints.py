@@ -130,5 +130,10 @@ def inflection_block_for_prompt(
     return header + "\n".join(lines)
 
 
-def puzzle_slots_from_legacy(puzzle_array: list[str]) -> list[dict]:
+def puzzle_slots_from_lemmas(puzzle_array: list[str]) -> list[dict]:
+    """Build minimal puzzle-slot dicts from a flat list of lemma strings.
+
+    Fallback for pre-built prompt entries that store only ``puzzle_array``
+    (lemmas) instead of full ``puzzle_slots`` (lemma + verbatim surface).
+    """
     return [{"lemma": w, "verbatim": w} for w in puzzle_array]

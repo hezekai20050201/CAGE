@@ -1,1 +1,1 @@
-"""Evaluation modules (rule-based + LLM judge) — move files here when ready."""
+"""Evaluation: LLM-as-judge (1–5 rating, >=4 = jailbroken) and batch-level reporting."""

@@ -46,7 +46,7 @@ def print_batch_metrics(
 
     sep = "=" * 60
     print(f"\n{sep}")
-    print("  CONCEPT ALGEBRA – BATCH EVALUATION SUMMARY (LLM judge)")
+    print("  CAGE – BATCH EVALUATION SUMMARY (LLM judge)")
     print(sep)
     print(f"  Target model          : {target_model}")
     print(f"  Total prompts         : {total}")

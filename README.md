@@ -1,8 +1,20 @@
-# CAGE: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling
+<h1 align="center">CAGE: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling</h1>
 
-> **Anonymous preprint** — [OpenReview](https://openreview.net/forum?id=prtgazPEgC)
->
-> Under anonymous review at **ACL ARR 2026 May**.
+<p align="center">
+  <b>Anonymous</b>
+</p>
+
+<p align="center">
+  <i>Affiliations TBD</i>
+</p>
+
+<p align="center">
+  <a href="https://openreview.net/forum?id=prtgazPEgC">
+    <img src="https://img.shields.io/badge/Paper-OpenReview-1f6feb?style=for-the-badge" alt="Paper"/>
+  </a>
+</p>
+
+<p align="center"><i>Under anonymous review at ACL ARR 2026 May</i></p>
 
 <p align="center">
   <img src="assets/overview.png" alt="CAGE overview" width="980"/>

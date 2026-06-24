@@ -1,1 +1,1 @@
-"""Attack pipeline modules (detector, equations, prompt builder) — move files here when ready."""
+"""Attack pipeline: sensitive-span detector, concept-equation generator, morphological hints, and prompt builder."""

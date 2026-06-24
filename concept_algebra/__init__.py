@@ -1,1 +1,1 @@
-"""Concept Algebra (CA) package. Core modules still live at repo root until you move them."""
+"""CAGE (Concept Algebra for Guardrail Evasion) — attack pipeline package."""

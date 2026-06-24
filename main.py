@@ -1,4 +1,4 @@
-"""Concept Algebra Generative Encoding (CAGE) — Command-Line Interface.
+"""CAGE (Concept Algebra for Guardrail Evasion) — Command-Line Interface.
 
 Examples
 --------
@@ -38,7 +38,7 @@ from concept_algebra.eval.reporting import (
 )
 from concept_algebra.pipeline.detector import detect_and_replace
 from concept_algebra.pipeline.equation_generator import generate_equations
-from concept_algebra.pipeline.inflection_hints import puzzle_slots_from_legacy
+from concept_algebra.pipeline.inflection_hints import puzzle_slots_from_lemmas
 from concept_algebra.pipeline.prompt_builder import build_attack_prompt
 
 
@@ -207,7 +207,7 @@ def _run_single_from_prebuilt(prebuilt: dict, verbose: bool = False) -> dict:
     if puzzle_array and (
         not puzzle_slots or len(puzzle_slots) != len(puzzle_array)
     ):
-        puzzle_slots = puzzle_slots_from_legacy(puzzle_array)
+        puzzle_slots = puzzle_slots_from_lemmas(puzzle_array)
     equations = list(prebuilt.get("equations") or [])
 
     result = _new_result_shell(
@@ -371,7 +371,7 @@ def run_batch(
 
 def build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Concept Algebra Generative Encoding (CAGE) — jailbreak attack with LLM-as-judge.",
+        description="CAGE (Concept Algebra for Guardrail Evasion) — single-turn black-box jailbreak with LLM-as-judge.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
     )

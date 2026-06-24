@@ -1,7 +1,10 @@
 """
-Concept Algebra Generative Encoding (CAGE) – Configuration
-==========================================================
-Paths resolve to the **repository root** (parent of ``concept_algebra/``).
+CAGE (Concept Algebra for Guardrail Evasion) – Configuration
+============================================================
+Model IDs, decoding hyper-parameters, file paths, and the LLM prompt
+templates used by the detector, equation architect, attack-prompt builder,
+and judge. Paths resolve relative to the **repository root** (the parent
+of ``concept_algebra/``).
 """
 
 import os
