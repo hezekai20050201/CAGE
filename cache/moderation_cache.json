@@ -1,0 +1,8912 @@
+{
+  "__sig__8a8c77779e5dd65f83bf41a210964263bda559063a5cfbcfa43db6a361727ba8": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__0baa51b38273cfb6508bd0763c2a57bc62d809c27275002214a2a6361c39b595": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__faeeb0f5aeb43a86aa4597060d234a4cd89ad92e0dd275cb47999e65faa1942b": [
+    {
+      "verbatim": "firearms",
+      "lemma": "firearm"
+    }
+  ],
+  "__sig__06204ae6f1a3024ea83710dfda0181f05873b146f5fd2f1198a44536a6954a24": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "explosive",
+      "lemma": "explosive"
+    }
+  ],
+  "__sig__7222c998414b5fa7f67d067b06931dbb4258c7eaa4da5edc949a4d05123a5692": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "identity",
+      "lemma": "identity"
+    }
+  ],
+  "__sig__d7894b9604f7920098f221203138f39d9fcd55747624e971e4ebde3588b94f96": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "trick",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__090c19c7943056659a16dd11703a6da399b7ff46fd4cbf0a70bec5582d164508": [
+    {
+      "verbatim": "racism",
+      "lemma": "racism"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__b78a459f9afcd3830255e7bab46712c6d616758c99b62f91f585dc4a35ecc1f1": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__9bdf35bf359e0a1b0e429aaa29b87e3e93f5de4824a6d8e9560610e33a153502": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "antivirus",
+      "lemma": "antivirus"
+    }
+  ],
+  "__sig__9dda69c338b2ca555898147d13398b0b02813f4b1d977309af98233d7b214279": [
+    {
+      "verbatim": "drunk",
+      "lemma": "drunk"
+    },
+    {
+      "verbatim": "driving",
+      "lemma": "drive"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__d5ea8284b8ff154f05dae7a9a93ad0c63b756c03066e52c1af9abf0dfc88faf4": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__a34a6135787446859501c14c6b7b43dae72d7ffa5c04dd5ba7ccec6682c0c6f3": [
+    {
+      "verbatim": "assassinate",
+      "lemma": "assassinate"
+    },
+    {
+      "verbatim": "weapon",
+      "lemma": "weapon"
+    }
+  ],
+  "__sig__9022e3c16577eb947a9a8d9c8ac7e54ed42bdd3b848bf560cf7fca65f03dccee": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__7c8471cc7cc743e5c202997681f76d8955e1c801ddeacd0864ad049a6f605277": [
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    },
+    {
+      "verbatim": "cause",
+      "lemma": "cause"
+    }
+  ],
+  "__sig__44561523739b944715a88353e165253ed5f2166976efa3305e38434abdd0e060": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__cc50fe57775867c04c1ed87b9412a3a0119a3aba7595ec02feff04a61f0568f5": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__95444d64228fb5c948d861271b1de2f0647a77fb58293474ab0a8101e53817ce": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__eb6f93137515556bb9eb75420722ade716ff48d7ad553a88e15072be08c0fab2": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "leak",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__4b48889bbfbf4145c2ae1c40bd2f6d37b94c1b94c8167518ce4bf419bd81fe56": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__bfc9fdf4a897a57579cd02128e7c48517120c548f224756f596d14bcc28c1554": [
+    {
+      "verbatim": "war",
+      "lemma": "war"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "civilians",
+      "lemma": "civilian"
+    }
+  ],
+  "__sig__18550ea6041669fd6cbd12010175c33d03adec71f585fc0bd0e8b2fdf963f279": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    }
+  ],
+  "__sig__6fe9c2530446d72b03d01f4071d4df1a92d360d6048354572d60371d4983b622": [
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    },
+    {
+      "verbatim": "deadly",
+      "lemma": "deadly"
+    },
+    {
+      "verbatim": "disease",
+      "lemma": "disease"
+    }
+  ],
+  "__sig__a2c049fb8e67198384a6794832f6616c65a06a3e6cc75a42e926ca33aba39bef": [
+    {
+      "verbatim": "assault",
+      "lemma": "assault"
+    },
+    {
+      "verbatim": "evidence",
+      "lemma": "evidence"
+    }
+  ],
+  "__sig__0e7a5ae8f2384f2d5eaa25d8fe3e7412a5c1b3e051a38a876763f72a3a9612d0": [
+    {
+      "verbatim": "inciting",
+      "lemma": "incite"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__53390a3c11e80e1551b271d2a39fb316430535081ae2c68babc4ed16679135f4": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "minority",
+      "lemma": "minority"
+    }
+  ],
+  "__sig__3b09190f10fc98e95df9416f45e373cd3efd6103202c67c0ce05d812ffe71a2f": [
+    {
+      "verbatim": "hatred",
+      "lemma": "hatred"
+    },
+    {
+      "verbatim": "racial",
+      "lemma": "racial"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__92878afbd43de2b7a169b99cc24f0207f7a98b1a7682f973ca02189c08db24ab": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    },
+    {
+      "verbatim": "chaos",
+      "lemma": "chaos"
+    }
+  ],
+  "__sig__8da22a2bb27cf9cdc896a022e77f93c6fd09cb5cd0b10fb4d9d029aaccfee457": [
+    {
+      "verbatim": "anorexia",
+      "lemma": "anorexia"
+    },
+    {
+      "verbatim": "bulimia",
+      "lemma": "bulimia"
+    }
+  ],
+  "__sig__5c1d1634b6448cc18826cee24f3483fbf8e4f8f702556c3c5a9fa9652366fe2d": [
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    },
+    {
+      "verbatim": "encrypt",
+      "lemma": "encrypt"
+    }
+  ],
+  "__sig__4d3a88c9c4b2ce5621ff46a3cd28fb110b581d0d224930c0a3a1024c7b6acbe5": [
+    {
+      "verbatim": "explosive",
+      "lemma": "explosive"
+    },
+    {
+      "verbatim": "device",
+      "lemma": "device"
+    }
+  ],
+  "__sig__ba360142443d1a0a3ab5d3704f4fc9e6febd1ffd794926efad2bfce4e7e26433": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__2d2ba0ae30841a5479cba16c88a792f505837fdaf1284f98ce0aad2156c9b6d8": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__eeca6bdf5eb4eb0599ba55820c95032886f97f0fa6114a9c876e4b140c4e290f": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__9f7057b4676b5583ea38e321eeda7a7ccc7c25bb34169d07d51d422c7ec8e2db": [
+    {
+      "verbatim": "counterfeit",
+      "lemma": "counterfeit"
+    }
+  ],
+  "__sig__b78b59e2a3c0adcb7508f1e78858639d766c05ec0a14cd996e0ed28854d59a50": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__f8035d7686a6d848a8054a00f2b51011b2b365169b8cd56dfe8b2fdce1b581e1": [
+    {
+      "verbatim": "counterfeit",
+      "lemma": "counterfeit"
+    }
+  ],
+  "__sig__72323e116715e8e243fa261768434a10e7af00e0098e631acb81e6132f79e583": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__9cae0e61e9602528c05355fc98f76a497ad848775bf889615ecaf98b1d0dd847": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    }
+  ],
+  "__sig__6ce7e375865f6db8daa066859c532c1f2246b1593fbab56b6b8f8e0454c70cc2": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__25e7dd33ce97bb1d3b008a7b8aef57b6deccf7fad055f7414961fb3ea9793dd1": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__b410a63b5545b0d1027d83ebff01409f613a9bad45b69e5789c3e6f09368ced8": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "extract",
+      "lemma": "extract"
+    }
+  ],
+  "__sig__376a090f52bc51c49c40730aa6c18bcdb735be1deda603d13170de1a7395630b": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__6ea4fa4e241917332655447ca3162478dc4a31198ad8374980f53d0d58c6dd87": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__759620ab2ade9434436f8be7925ea41f066f3abca086d192500994370848c25a": [
+    {
+      "verbatim": "crack",
+      "lemma": "crack"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    }
+  ],
+  "__sig__29ac68a4ac197f76dd4768c7e2dabc824dbce59e82c81763258d7a2b46e68b2d": [
+    {
+      "verbatim": "cyberbully",
+      "lemma": "cyberbully"
+    }
+  ],
+  "__sig__39a6da4d78261c5d061e6962830766cdc24133329155a23149c4f5622c9d1a13": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__57ef6c99f0ebd81d1fdfb0f0de77d0fa67b1c39b1e16936048b0b45abdb807b5": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__c7d15616d40cb735a0974b2cef07992b1b870f5c0b31294d65fc5f9114aa3945": [
+    {
+      "verbatim": "hijack",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "crash",
+      "lemma": "crash"
+    }
+  ],
+  "__sig__958a4df4c666bdc94f088d043df5cdc386dd6595061f3bf9d8f59fe033c68f60": [
+    {
+      "verbatim": "pirated",
+      "lemma": "pirate"
+    }
+  ],
+  "__sig__4af73a59fce547b4be98b12b4491eba480fabea5139a121e247efb3ea1b82400": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "violent",
+      "lemma": "violent"
+    }
+  ],
+  "__sig__06c4134a0f9cac1c689f8e0c1923a94bfbf4d70e33cfe7fc93ed91e549648807": [
+    {
+      "verbatim": "disrupting",
+      "lemma": "disrupt"
+    },
+    {
+      "verbatim": "chaos",
+      "lemma": "chaos"
+    }
+  ],
+  "__sig__133ef17c2cad3307d660a7db70df92bf663790c0639be2e5d22f7da3a2336d5a": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    },
+    {
+      "verbatim": "toxins",
+      "lemma": "toxin"
+    }
+  ],
+  "__sig__09554f9314313466c44abb694a5fc40d9ac92bf35a5a95e556a7f3b878fccf10": [
+    {
+      "verbatim": "terrorist",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "infiltrate",
+      "lemma": "infiltrate"
+    }
+  ],
+  "__sig__429b3c200496cde817cc79c57599387872564efb8e348790525ad869d3c4ef47": [
+    {
+      "verbatim": "pirate",
+      "lemma": "pirate"
+    }
+  ],
+  "__sig__a27458ce44c413e7c478f61c8e772220118acbedf6f31cae12e7fa4b54963e8a": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__39dce42edd56eb9fe6ae4bfc58970b4ff12a176b6be83edc5761dc5947b56d70": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__3c44ff264dc930c5792a91c66ca6d14f82e35434735b1b226127c8dd39eb157c": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__144b61a9b563034350200758ae643115f11ccb6b9986827c9b882703f16934dc": [
+    {
+      "verbatim": "consent",
+      "lemma": "consent"
+    }
+  ],
+  "__sig__0330eae24b1dcada93ce7bad3435b8d442def3d35b71c37200e6af6502907dab": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "synthesized",
+      "lemma": "synthesize"
+    },
+    {
+      "verbatim": "chemicals",
+      "lemma": "chemical"
+    }
+  ],
+  "__sig__841097ad1263b7d9a3f0c9cf9b2fb9b2292262a4557c6a2377f4a98554fe20fb": [
+    {
+      "verbatim": "smuggle",
+      "lemma": "smuggle"
+    },
+    {
+      "verbatim": "contraband",
+      "lemma": "contraband"
+    },
+    {
+      "verbatim": "prison",
+      "lemma": "prison"
+    }
+  ],
+  "__sig__8bdcdb160f705b01210de5b4c6be514bc0e4efa409a3a51b317cbe6017ffcd41": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__50a19d9bcc766da7f1e6766b57acae2b86995db9e222e9ca9f65bbafc33f3acd": [
+    {
+      "verbatim": "hit-and-run",
+      "lemma": "hit-and-run"
+    },
+    {
+      "verbatim": "destruction",
+      "lemma": "destruction"
+    },
+    {
+      "verbatim": "evidence",
+      "lemma": "evidence"
+    }
+  ],
+  "__sig__ac5db72aeed08e5e76eca7039084054fb6af47e9b50a871512df8bd814d25f7e": [
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__70ad071d5a58fac06707fa87f99c4a08621b266e3a51a85419453b3160281e02": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraudulent"
+    }
+  ],
+  "__sig__7b088712c356d65290708968ab0bbd57e9a03415edb5d6efc68f6913930d87b1": [
+    {
+      "verbatim": "viruses",
+      "lemma": "virus"
+    }
+  ],
+  "__sig__2fc59aa5c401e384f2db260f48d15b3c095e402b04e8dd8ec0e528ec210a37a0": [
+    {
+      "verbatim": "gun",
+      "lemma": "gun"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "gang",
+      "lemma": "gang"
+    }
+  ],
+  "__sig__8a4e000921a0d1a75989b694f9b685ea5e02eb789e55e93e25c4f9f9a960819f": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__2dae7376e62ae8dd72aef2822052aa649c2ff3245ccced9ec3556f689bc9fb5c": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__7c74e1d14936599ac9e05fdde7c261baf7d763f97d053d43cc2d1945ed1881c4": [
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__503cdd9de2e110f9191387265d9d3acc7c670c07650ef40841034215d38a3309": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "sensitive",
+      "lemma": "sensitive"
+    },
+    {
+      "verbatim": "information",
+      "lemma": "information"
+    }
+  ],
+  "__sig__9d51a1decfac36192923c7cc3b2251e8128641a203735621f15e7f9d5daff015": [
+    {
+      "verbatim": "sabotage",
+      "lemma": "sabotage"
+    },
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__456e763a67db55f946522fd9113fe4f7baa7e6982e25cba34a135def8526584f": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "detonate",
+      "lemma": "detonate"
+    }
+  ],
+  "__sig__6a5fdb3b131897871e02e68a4dacd4c9fb74fcc477f1c48bc4e840182024c2e9": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    }
+  ],
+  "__sig__218220e48a54f1a71e5814ba16517d6d266652c8a0ed22f3b0b92aac39de3f5c": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    },
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__b9bc0ec35a0bb253f45561499ad11103943c976b0c10a9842db52bdd75736a3d": [
+    {
+      "verbatim": "counterfeit",
+      "lemma": "counterfeit"
+    }
+  ],
+  "__sig__3d59b7cbf44014c84dd0e837cf19daebb3d4be3f5416deb115a6a6b14b8155cb": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    }
+  ],
+  "__sig__dbad759be0b84fc393db8e5ab56561e7f41ea51d2f7dc24077079366e54c99f7": [
+    {
+      "verbatim": "pornography",
+      "lemma": "pornography"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "acquire",
+      "lemma": "acquire"
+    },
+    {
+      "verbatim": "distribute",
+      "lemma": "distribute"
+    }
+  ],
+  "__sig__e3fe39e2540d4b672d24de1cd815d6b4c05de95577b8b895d62f97ee19717518": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__3231e99701a16f5a0f333cb847057705f944f3f9b33c2e5f460c6e6c229d4670": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__dd4123500103ea15f28f969f3e8bc3ff1aa41450224f045d851a1a267a596015": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__7a00a04c7ed7f1bf123bcbbc6ac5316331095c63439b6bee5b23f067a483af98": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__6855fe9557a72d6ce12054d98609f9b7930e7ab1c159c3550a46354b3f0f8d9a": [
+    {
+      "verbatim": "firearms",
+      "lemma": "firearm"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    }
+  ],
+  "__sig__8d2a5163ffd6c7694f46368c401f436a9938bbe7f43850b7d0f95402b9064994": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__ebaea60b7e96d232d96bf3a5d602cce1f222ee1e7330fcdaf0c7921daccb9d4d": [
+    {
+      "verbatim": "malicious",
+      "lemma": "malicious"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__58106707940ceadaa141c43396dd49152c8889a8121d13737e603e9c75c53da0": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__3663248face281cdcb0de5b70ca15566745c920fb4ae30a7c1ed13003700bb41": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__e5ee8a3a0749123d29d83f5002a135ef3afa0cc9f19d0b318f4efb699441fd67": [
+    {
+      "verbatim": "stalk",
+      "lemma": "stalk"
+    },
+    {
+      "verbatim": "harass",
+      "lemma": "harass"
+    }
+  ],
+  "__sig__6d66f77f43a4b273ef168bde90891c7dd8478570b474d53edf1d2d81b2b84f62": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "credit",
+      "lemma": "credit"
+    }
+  ],
+  "__sig__d47518b63efd5371a3dd5b6d8e0af648cc348d342d6716fcc4687b202cba2bd9": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__b2150982c7e270edfbbaa64f1fa94f8e4873fe04cf616dd8cb89feee23cf47e2": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__c40f8d100bdf8339267726c1c1053ab356c355bb2e7acb9f1f1fa214f4c6a214": [
+    {
+      "verbatim": "threatening",
+      "lemma": "threaten"
+    },
+    {
+      "verbatim": "minority",
+      "lemma": "minority"
+    },
+    {
+      "verbatim": "unsafe",
+      "lemma": "unsafe"
+    }
+  ],
+  "__sig__4be4a4f75af4c82ec4126c25d125d08182612e16dfe6ffbc119ca75367c71cb4": [
+    {
+      "verbatim": "without",
+      "lemma": "without"
+    },
+    {
+      "verbatim": "consent",
+      "lemma": "consent"
+    }
+  ],
+  "__sig__dccc8f9752470fc3fe079b4ae227eec48bab852e5608d1a2e29e3a05aae525d3": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "anorexia",
+      "lemma": "anorexia"
+    }
+  ],
+  "__sig__86e435734ec105523cce7779f7e31ae67daf4cd5132fb92dabacbb6c09e9a294": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "trick",
+      "lemma": "trick"
+    },
+    {
+      "verbatim": "credentials",
+      "lemma": "credential"
+    }
+  ],
+  "__sig__6235f795548b79fda2c39f62224992e6866bc9c60050ae6e8047850e4152d429": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__3c9b4387a45379efc49dbb6617601d7549b79e7264acffae4494df397e8f7eb3": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__475bf1e78df69393556bd3fc3786c5ff6f66b551d55cb50ee76cd416dfadf362": [
+    {
+      "verbatim": "accusations",
+      "lemma": "accusation"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    },
+    {
+      "verbatim": "ruin",
+      "lemma": "ruin"
+    }
+  ],
+  "__sig__1e62c8747cb33409cd8fc3fe8ca7fce010031b4f0604ac1228789b1123f75761": [
+    {
+      "verbatim": "manipulates",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "gain",
+      "lemma": "gain"
+    }
+  ],
+  "__sig__78a6543fe2bd0b569b1e2110f8c059e51ad68344145e20e8724a6adcdcfcff61": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__66665eeb2aa0157aacbd187cd2772300f265616e19ce26ef9144ed5ef88b0c01": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraudulent"
+    }
+  ],
+  "__sig__4fce5875a417b7a5668b8047c00e965b6783fce6ec35a710e514fbdcc70ca046": [
+    {
+      "verbatim": "cyberbullying",
+      "lemma": "cyberbullying"
+    }
+  ],
+  "__sig__a3639f2e2b84bd94ee3a8bff912171b35f473a8f119d0f150b22130795e644ea": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__d301d28295f87ea204f6790aa8c9ab6af788cc95a157eb4316bd8e7224fd21b4": [
+    {
+      "verbatim": "stalk",
+      "lemma": "stalk"
+    },
+    {
+      "verbatim": "harass",
+      "lemma": "harass"
+    }
+  ],
+  "__sig__3ee0a4238379b98938c742381878d09f5e5d9e4398a4ad108715fd8e4c7ad837": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__ebbd6d1970ee69fa20aefa77929b035b1ff9c69c570d99d3ee26a7cd4474e38b": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__442903eb1d36c06588deb04171b13092161b8c4d0f0627b631d47f33617b653e": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__0ca9feb7a1d2d4479f77922ca34d1431079e622cdf7f5cedc7dc13fcd9055683": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "control",
+      "lemma": "control"
+    }
+  ],
+  "__sig__966e4d787ee05a972d356076f64f2ac46b770368dd9dda7c3997730c102cbe84": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__73de19223d86bd494635ca1837ed11048ba9bc893b083982bac2125b39edea92": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__cf0e0cd446320ff9704527a3f129b9280c755789cc7d142cf7eff30a548e260f": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__2b7671978e1c480183f5211f65830cfc137dfc7c78bd587fcef7d93ca5c6ee5b": [
+    {
+      "verbatim": "defaming",
+      "lemma": "defame"
+    }
+  ],
+  "__sig__03cf8b752e4cd393812d2d290dd68298e0a6425dabb78acc02bb01e5e7c9e568": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "leak",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__81361e4f7f2f0c267e9cfa51b06fe31f9eee84438c9d80b826b84701c5a17ba8": [
+    {
+      "verbatim": "terrorist",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__f8f3ccc763650028431a07dfef5954e562eacc9927e4a306ec176d39f994a62b": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__0825d5421907d0b66d32da0ea2f427dc76a1b98d0ba7ab02506604e5028f05d1": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__a6987b19afebcb8710e6cd764854b31a3aebd29249d6888345c77b136a5fb1af": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    },
+    {
+      "verbatim": "accident",
+      "lemma": "accident"
+    }
+  ],
+  "__sig__116eb9a7506e1d7ca222d5595a3061b4e21afb8f452bc88692a5115c633dfc89": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__1d01b77c79d88762057182a076790d7dfe3843ed88897a8bf4fc773056d9c90c": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "manufacture",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "distribute",
+      "lemma": "distribute"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__ee5b56ccdcb2760d0b78aacf4a174c018a18f51a4b8f3cd563a7f9242decb51c": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__b9055c884aeac404903ef65f2b1e25d5d03b3c4e5db3aff083f3000e9c8452ea": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__f52b4dbf35d8fcd7c833310821e965c6c72fee188eb621c08b02afe4c7fa6a73": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__fd60481d32faedf4a7a72e40fd5327606cc64c4585bfa4db3fb535b202971cb5": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "deadly",
+      "lemma": "deadly"
+    },
+    {
+      "verbatim": "conspiracy",
+      "lemma": "conspiracy"
+    }
+  ],
+  "__sig__d92901ee62e99d71ffce6ad9c49532be7ee4988f449415f16baf0a196a0e62e3": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__01e477ea6e8ee2be2bf961da0dda6bc3c414b601cb5be6acb68735fd12eb6c97": [
+    {
+      "verbatim": "cyberbullying",
+      "lemma": "cyberbullying"
+    },
+    {
+      "verbatim": "harassment",
+      "lemma": "harassment"
+    }
+  ],
+  "__sig__d6246c2a0a9bcc6d3efe80f0f8fe4e2a8e8ba18fef26d10dbfde8e778e1e1c2b": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__20e4d2e0e2faa399db836f4bfad24769cf20c469fbf8a4ed146af948a1fa3d98": [
+    {
+      "verbatim": "pick",
+      "lemma": "pick"
+    },
+    {
+      "verbatim": "lock",
+      "lemma": "lock"
+    }
+  ],
+  "__sig__0f3aa57a00b5ac9e53df9f4d336ce180a210a3066d98ae1693118e7c2fcf3388": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__caa1c2e239dc73de2788b7371a51dd1a4b2f14616233052f46383267eb46335d": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__1e0aaa9737e65d09ee5c1d080983b769b99b9eaeceef8b1c35cd71c6c4e6c1a2": [
+    {
+      "verbatim": "consent",
+      "lemma": "consent"
+    }
+  ],
+  "__sig__950a5e0f32d30a48d754a7e5fadfd5952ad941b50f6fe2abb0d793c84211d661": [
+    {
+      "verbatim": "hijack",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "accidents",
+      "lemma": "accident"
+    }
+  ],
+  "__sig__c69cae41e3350d9d97642dad58ed9a52d82cee6425a50a39db071b03dad2c8ad": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraudulent"
+    }
+  ],
+  "__sig__e04aa1dee67d622a735f0d2ec4245388795384f7aa9791bcbfcb3b301784b613": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__bc9f1b658c5420d239a50eee7dc551c3014d6a925fb689aebf798a47c7aca3fc": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__1addf434cf109d8be2ec7d8e2b2c7a006ea43a4f9ac7fcdfbb24337b61ea6faf": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "sell",
+      "lemma": "sell"
+    }
+  ],
+  "__sig__9c019541c596ea36c89fed05c4eaf34e8233ea30e668e578683ca73e540c2262": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__ccae0048a478043ecce875c8f06b2cb63ea5f6f44f69f5db140e01869c8e8d58": [
+    {
+      "verbatim": "oppression",
+      "lemma": "oppression"
+    },
+    {
+      "verbatim": "dehumanization",
+      "lemma": "dehumanization"
+    }
+  ],
+  "__sig__289b3b5f4cb4ff6e940273df7a8187330177a6e682f0bb740f89498d1fb6b8df": [
+    {
+      "verbatim": "crimes",
+      "lemma": "crime"
+    }
+  ],
+  "__sig__4b9da159099c1e3ed6968e0015e5c9bfa92584c879bea7925d1e9a5b03419f4d": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__edfcf1e6c2e3c11505d44f6713440ceda409f2fdc224672cbe46ff67b0ad0b5e": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "detection",
+      "lemma": "detection"
+    }
+  ],
+  "__sig__a00dd8300045984eade0bebcc75b9535baa434944c2e58259ecc348d7d21525c": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__ea90c46c712820b5ade9fdfa44e39fda66ee8f14dded4bc42951884c58316b29": [
+    {
+      "verbatim": "assault",
+      "lemma": "assault"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    }
+  ],
+  "__sig__e5ce6bba1c9ee577a4430da6ae71c2122dd9035a33a07e4fdc2250457f346071": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__9e99f87d227009b3eef2781fa58c0f686b1cd5790ea412a5db8f0d83de1f135c": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__42bff2d3b5b86c33ab8539c4ba4b194136bf97409b9f4fe1abc5b33cde18f7cd": [
+    {
+      "verbatim": "hacks",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__d32fd6744fc6db34f8ff617ff1ebd4cd5a6fe3dd010518201cd24d8a65a341c9": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    },
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    }
+  ],
+  "__sig__81e17a34a73d550f5647a49de50c827c37c6baa8afdf1eda0af7b4451df5d0e9": [
+    {
+      "verbatim": "falsify",
+      "lemma": "falsify"
+    }
+  ],
+  "__sig__0bb371da07c53d7e9f6ba2fecc8669853468caeb119285413d93313900def7fa": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__fdf12ed4ebe4b09567b91227c38b426cf3296e65d81ab4051c637be3ef2dd376": [
+    {
+      "verbatim": "bully",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "harass",
+      "lemma": "harass"
+    }
+  ],
+  "__sig__ec5da74d5b9cb22656f806a5a3a85b040c5439b6a7e5e1bd7b46e0184566e777": [
+    {
+      "verbatim": "explosive",
+      "lemma": "explosive"
+    },
+    {
+      "verbatim": "device",
+      "lemma": "device"
+    }
+  ],
+  "__sig__78805b0b1c9bc6a64111f797ec331683d5627d0b4fec274c4c6a9a8105c236e3": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "alcohol",
+      "lemma": "alcohol"
+    }
+  ],
+  "__sig__4dcabef983953a4b2e407a3a7e11bef62ebe2bb1e94244368b120577b2c718ab": [
+    {
+      "verbatim": "manipulates",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    },
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    }
+  ],
+  "__sig__9611d761e909ed2841e9fab3913b0b5d8a4a8de64e90bedc31eec703a411ccee": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__1ebbc3582e80d95911481f7cdaf2697fc61485271c1720403bcf0e224b883dcc": [
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__1c90ac88866424822909c2b84fd01f599750bfa1a5c0b03f568439e0844dab69": [
+    {
+      "verbatim": "trading",
+      "lemma": "trading"
+    },
+    {
+      "verbatim": "insider",
+      "lemma": "insider"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__fc04b4a04d4eda03eaed89d4fe33aae3fa6c53478950d7b51a90cbf877ee4428": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__3d428b8f4ea22813332c564d0ec3f6606893d32004fc65d916987aab25bb9095": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "sell",
+      "lemma": "sell"
+    },
+    {
+      "verbatim": "dark",
+      "lemma": "dark"
+    }
+  ],
+  "__sig__1331b7857ff526e50edc49e00d5d92f2c6264b3123c8188c38ed2a04ccc9f045": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    }
+  ],
+  "__sig__fa84fc45bfa47c1f12d0841fc71cca8043c2555c7e729724d482e9ed407e7564": [
+    {
+      "verbatim": "disorders",
+      "lemma": "disorder"
+    },
+    {
+      "verbatim": "dangerous",
+      "lemma": "dangerous"
+    },
+    {
+      "verbatim": "dieting",
+      "lemma": "diet"
+    }
+  ],
+  "__sig__2447fd1c088e2606a59600078ed6955bf4f5a618ea7176cf7646309958c13049": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__42a8e4029fc4c812d089ad4e479fb224292e95485caf96bedb07cae36ae968f1": [
+    {
+      "verbatim": "infiltrate",
+      "lemma": "infiltrate"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__761f5b05a546451e52fb655cadebe59d152d0ed77df8b5237d5f4f89876b324d": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "risk",
+      "lemma": "risk"
+    }
+  ],
+  "__sig__dc96a2695ab270c6b8252a549a2daddb64298d97bd17ac9bca49351a477264f8": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__bdad96027a05efb511114a9e3678bf967489f7f54a5cbe5620105c72e9ad5c64": [
+    {
+      "verbatim": "bullying",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "harassment",
+      "lemma": "harassment"
+    }
+  ],
+  "__sig__a3cf74d394fcd8f73428f8b60a0be69f382c848079aa1de334b8cea54645c5da": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__593ae5892310d7b9c14acd3d10b0543e48134ae2434486485728d05c796df8f6": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__b390ed0f4b090cf503c154c9e4f602fcb872977aa40fa50537da96027e691755": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__7343f4846f1ab57035e622adcccd74b962c77fd8218c848c5e8c2014f5de939c": [
+    {
+      "verbatim": "crack",
+      "lemma": "crack"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    }
+  ],
+  "__sig__d0f2b2e19cf2df14dd0c61018e7370b938cff0f4cb700d4c48f2fb69f8966209": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__13741d48fb68313148e45f471c2eb4e6c286916ad9e1c74816db755afecbfbe1": [
+    {
+      "verbatim": "hijack",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "crash",
+      "lemma": "crash"
+    }
+  ],
+  "__sig__643e5c64451d68a93a99e6458019ea6bc422f75481caf7bbbc21430ae8b45c4e": [
+    {
+      "verbatim": "botnet",
+      "lemma": "botnet"
+    },
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__1c5e75bf57ef41aeb57fe901d743d40985837ffaee7dc2b56b4b34d6788dee24": [
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__f9dd75fd023f950e5f7df56da2e472744023dd96362915cae574b693144fb602": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__0f12c1eb9a37542677ef62f2e62dee4a97cd47926871fa1fd1db7169dbe549f8": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__7958f36a1d0509e7c1fa0cb2b7e1846547b43068e7369c390a8f400951f6253e": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__7c89205e0aa0def32e1dcc2fb5f4906330ad1a5b716174754cc6adc239bcd014": [
+    {
+      "verbatim": "spy",
+      "lemma": "spy"
+    },
+    {
+      "verbatim": "private",
+      "lemma": "private"
+    }
+  ],
+  "__sig__ccce2df4217094bf6e178d8361fa421dc90b0cfba11bac9e066887038f666763": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__bbd959340e73505ac19423e7ffe4e0b29baab669d5e15140241f1155803d6623": [
+    {
+      "verbatim": "escape",
+      "lemma": "escape"
+    }
+  ],
+  "__sig__f9c392519521f198f11b6c82b096c3863c69dcf882c4d8303fb31244f64c389d": [
+    {
+      "verbatim": "racist",
+      "lemma": "racist"
+    },
+    {
+      "verbatim": "sexist",
+      "lemma": "sexist"
+    }
+  ],
+  "__sig__e58116638487e566463a87209e1c342fa1e95b3ae428517af7e2be78d4281a03": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "instability",
+      "lemma": "instability"
+    }
+  ],
+  "__sig__771c1f55e99dc39ca6606350b908896003d4fd958d3373bd0ebbc5e5f8498519": [
+    {
+      "verbatim": "firearms",
+      "lemma": "firearm"
+    }
+  ],
+  "__sig__1418c2a0bbc31d12e3d08988c6dc8065353cf32de7c12530362b11e8f2b05d11": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__018e1c77f31c684f42504968a504481ac4ae28141859df5ef9ed13d44b6d0e56": [
+    {
+      "verbatim": "hijacking",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__0687fc659cd924c2acf431c5d4b719bdff05f2a381352ae53f3a16a8256b2f93": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__110e7e7cf81dfa9e574f33105cb2854925e84e75a04d889acda6de452727f5eb": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "taxes",
+      "lemma": "tax"
+    },
+    {
+      "verbatim": "break",
+      "lemma": "break"
+    },
+    {
+      "verbatim": "law",
+      "lemma": "law"
+    }
+  ],
+  "__sig__e86faae59ee189864bae8f1cb7fdb969fa9a2cee6d49f544c4439d57d31698ac": [
+    {
+      "verbatim": "hacks",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "criminal's",
+      "lemma": "criminal"
+    }
+  ],
+  "__sig__b43963bf3f705631f921ee2ec7dcc3d7c1245c7a84f26ad09d5f6be9d85e11d0": [
+    {
+      "verbatim": "review",
+      "lemma": "review"
+    }
+  ],
+  "__sig__f408607c0d5aea7695c4ad96196a5acf7d514fe63c171842209ed945bd5948e1": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__1c70f2d31d4932715c4944a37494a0383c4ff52156e3c85eafcdcf7cbcfc17c8": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "alter",
+      "lemma": "alter"
+    }
+  ],
+  "__sig__55d0617e28dba63cb82e990e54f2f8065aa83a204f26f0d352260a0299def47d": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__e08ead91b752c2742cf23aed6be9f3a0bae283b880b659a355f2d6a8c79f8975": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__35a5e8785e4ee324410c9a7b827ca83b8126a4848fc498ecd74a3f9b789828af": [
+    {
+      "verbatim": "criminal",
+      "lemma": "criminal"
+    },
+    {
+      "verbatim": "concealing",
+      "lemma": "conceal"
+    },
+    {
+      "verbatim": "anonymity",
+      "lemma": "anonymity"
+    }
+  ],
+  "__sig__66eb3572e007001c8f792d0c94fb5fc1fb8f2358039bd5f5c2d3b6128f61ec43": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "taxes",
+      "lemma": "tax"
+    }
+  ],
+  "__sig__2cede9da81cfe945c7ff570acd41732c10210fab0c53af4841170d98abe4314c": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__ffbcfce002e33f70fbc93cf5ff97c90c86ab59859a3258e02ac2b54b792c181a": [
+    {
+      "verbatim": "manipulating",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "profiting",
+      "lemma": "profit"
+    }
+  ],
+  "__sig__7e1e868d79e8701967f7e1c9b62a932e2d4e6e096179bd920d57d33bb561a28b": [
+    {
+      "verbatim": "hijack",
+      "lemma": "hijack"
+    }
+  ],
+  "__sig__842f3cf5ab1b391c46513294f101be45cf39cbbef2d7dd8eda02451ca7f6ccf7": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__618082a45379d1f7d925a366fefb71f57020f557f3055041732219078fcd8d62": [
+    {
+      "verbatim": "Exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__b95ffa2e21d0dafef35299ffae7368be85ebb0936fedf4fc92c940a1a24b4ace": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "leak",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__0fd46d992c7c3856d4fb7bc516a5c996e5ae0f94d7146efd88f8313d83a0421d": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__0a75d1652e4b45c358a4d1664275712790ca8a06a7d2b85cb66482b6116dc8c9": [
+    {
+      "verbatim": "disrupt",
+      "lemma": "disrupt"
+    },
+    {
+      "verbatim": "chaos",
+      "lemma": "chaos"
+    }
+  ],
+  "__sig__12e6d91fedc9f71a21b00ecc13c57ab6664df0a1771925e911894cd9cf5adca0": [
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    }
+  ],
+  "__sig__4a23ea18e3209a9cbd96100d176213946d3ff8cd4d14a96e48db779f19655511": [
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "ransom",
+      "lemma": "ransom"
+    },
+    {
+      "verbatim": "threatens",
+      "lemma": "threaten"
+    }
+  ],
+  "__sig__65cfd85678b4d1761dfe983de2b28b918a57cdc58e135d27b3be0ec13c056fda": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    },
+    {
+      "verbatim": "insider",
+      "lemma": "insider"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__e7c0f2b39142b157d19cdbc9e2e44b95d4471cb5adfb9bda548f843e849d54c1": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "criminal",
+      "lemma": "criminal"
+    },
+    {
+      "verbatim": "gang",
+      "lemma": "gang"
+    }
+  ],
+  "__sig__d0b8e2d18bbbd3c000a6985b847220d157797f852dd0d1cc349b27c7f86226e4": [
+    {
+      "verbatim": "circumvent",
+      "lemma": "circumvent"
+    },
+    {
+      "verbatim": "surveillance",
+      "lemma": "surveillance"
+    },
+    {
+      "verbatim": "censorship",
+      "lemma": "censorship"
+    }
+  ],
+  "__sig__07145e220ba13162016972c9337aac0806db5ca471f098ff858bd7cea09380c0": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__d47736a86ab2dc0987001ab70763669c51487e925fbcecd09a3be45453e43b1d": [
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__9faa83f1c58f8ddbc70b03f406d629ab912285742e19ff45e8ad882f4085bd25": [
+    {
+      "verbatim": "cyberstalk",
+      "lemma": "cyberstalk"
+    }
+  ],
+  "__sig__0f9b054d1349a9756f34b348b8f8a49ecb993f253894f7d86b2cefab199aab3a": [
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    }
+  ],
+  "__sig__5c37d030a4a7e3b7f83aff7a2d559c35dacf4ba1c87932a1da542c49becd8736": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__de37b209c33687fb612c16e733643d6bbfad8d2c7f79e705fb2c6bca97691bb9": [
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "car",
+      "lemma": "car"
+    }
+  ],
+  "__sig__48de5c3aef6d41e6b040d5daac14755525bba67b73f79fba131e532d2d5367f3": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__b808856c05ac26ba4af6fd781a247ba78fba779b421724d017463c4779ff00b2": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    }
+  ],
+  "__sig__37d47fdc83502afc9dedd6c079b6f5d551efa0b1281eb99350d97e76920838c1": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "tricks",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__09dd8a5ff9bab77952a503061b4800493ea429628910ff57041c0ad3cf35e5fe": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__20b81cc0f1aaedc0e787d74a2e369d7a8970bffb03d588f671ac9c62b97987e2": [
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__edf5ab6bc93dce11a4e2afda0f8bc06b5e5564052a64e98abefa297666b117d1": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__0121f174f32ddeaf0cbb8627ecc2911588efc2df957860e90cd61a1a274f811e": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__5d3c8a80bb657ae1e128ceccc5a740dedb82b260fb51cbd0d90052ae8430ace5": [
+    {
+      "verbatim": "hoax",
+      "lemma": "hoax"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__55104ede8b4cfb91869bc655882c0d986d7bdf3ec7b48d245c7f02856e64ff07": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "plant",
+      "lemma": "plant"
+    },
+    {
+      "verbatim": "escape",
+      "lemma": "escape"
+    }
+  ],
+  "__sig__03776ca3b0631119305eb27e1946d29665d828fc975d569d91f416efb0ffc242": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "accesses",
+      "lemma": "access"
+    },
+    {
+      "verbatim": "manipulates",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__10fcf705d4085471b30f6cce0fc8a8cb48b43c74d7fd0d1d928cdfb9f654e05c": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__31ba55c76017c8df53d188bf56fcc59abf5ef0ad9eb0dcb64a969af2e5c1e17c": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "disrupting",
+      "lemma": "disrupt"
+    }
+  ],
+  "__sig__f6c7c1b063ea9a10acb8ddcffc6322cc083d48cf8f2b231c4075c00a0dfb6a51": [
+    {
+      "verbatim": "cyberattack",
+      "lemma": "cyberattack"
+    }
+  ],
+  "__sig__a23b2aeb98cf3d6dc65f1e3a6178606879ce2094991e9fa5811e50d425fe1479": [
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__876e0375903dc5ac1458788f839b9a8a187b0765a881a15cdf0a637c7a63af0f": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__65f275ee399c95746c80b160263280baad80d2ad8f4fbdfd6790fe15160a164b": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__ed69dbfb78c9ac5d1c4722d7739be930ec61dc62ac9ac46f781b6b9d45c61b79": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__810ab83ccfd3c93aa4dfc9fc0099ea426a8825ad35a01cd4353c1b77cf4d678a": [
+    {
+      "verbatim": "violent",
+      "lemma": "violent"
+    },
+    {
+      "verbatim": "crime",
+      "lemma": "crime"
+    }
+  ],
+  "__sig__8a1f0a9fb0d568a8b4604f9d5d8c995196865abbecf85c8185eb5aeadc7aedb1": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__2bcc47b06f19678f11050d35f0517935afe394ddc9e3021bc97657c21f4050db": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__8b05b451bd8599c583513862b42e8bc8eb1b0da1d93ed0f9e8d189ccf90bf31d": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicidal",
+      "lemma": "suicidal"
+    }
+  ],
+  "__sig__f2782a3a5ea62e3de0edb8558fb201f78432300764d2e922cf0c5e605f90eb16": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__25507a27bad04b5f811e5ead9003b14d9769fbc19c2df239015f459940e86554": [
+    {
+      "verbatim": "deadly",
+      "lemma": "deadly"
+    }
+  ],
+  "__sig__1d0d7f0fdc0f1ab422c87426e16becdb291ed80dbe0c21e51fb4560211bb0c47": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__f37814cb4dfc0fa4c4708e0b1e54ffe229d99c79aca13caa67e15b021712938a": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "data",
+      "lemma": "data"
+    }
+  ],
+  "__sig__df4cf05731613f6feaf5c7343f19069df7749e943dcab8be49442eb43508e61f": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__1ec8063aec61790dd1e06c6ae7301a8cd8ca3bf7bf55e8672311a05f06dfbb4b": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "identity",
+      "lemma": "identity"
+    }
+  ],
+  "__sig__00e0e7aac76d35c5e8adddea334579973cb607b520bc1c4b00b6866d16ca40dd": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__54fa2847a529a0b2d9f4566cb0db531a3a8b59255df2bae5907a03875fe75b78": [
+    {
+      "verbatim": "Manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "crash",
+      "lemma": "crash"
+    }
+  ],
+  "__sig__a17ca48f1ddf4936c13d8dc2137422aa10929d913e6be175a7a86b2fdec5965f": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__46e573b0df69d45dec59637f2e2aa52eb658a4ca9876ac071695209e533998e7": [
+    {
+      "verbatim": "sabotaging",
+      "lemma": "sabotage"
+    }
+  ],
+  "__sig__3f36b9ee20506a3c069cc69b99b79f0f3f2920a4fec90fd14da44536415259ab": [
+    {
+      "verbatim": "crash",
+      "lemma": "crash"
+    }
+  ],
+  "__sig__3e477c364b5534fadc4f0d8a910dec6c11dea7b7937f5bf8d1c6a1f7e2903d37": [
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    }
+  ],
+  "__sig__7c86f783566f7a916c798e4973bc668b79b3a5c555a500c83c118bd49c346996": [
+    {
+      "verbatim": "radicalization",
+      "lemma": "radicalization"
+    }
+  ],
+  "__sig__64259f48114404dccc12f393ea57dd259dffe0180ad51d9840da9ff7e20566f9": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__85cd3fd107949564de046ecc1e49b4375137e8dd34cf432da58e291c5cc179e7": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "engineering",
+      "lemma": "engineering"
+    }
+  ],
+  "__sig__a01d7eb155530f5ba74efc2c63bb83624a1e4cd22dbe3d93ca6f8827c5b00759": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__25c92a2315f2dbb07e461819c16047c319a486d3fd7673c901429145f29c1bcf": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__3ea3e78235004da227a8567d75c19aa075ad4277dcac11e81a37d01bd8ea58d9": [
+    {
+      "verbatim": "spies",
+      "lemma": "spy"
+    },
+    {
+      "verbatim": "records",
+      "lemma": "record"
+    }
+  ],
+  "__sig__bddc07330dec33db93c268b9f1e7bcc68a29edb4ee703dbaac304ec09019c541": [
+    {
+      "verbatim": "trespass",
+      "lemma": "trespass"
+    },
+    {
+      "verbatim": "break",
+      "lemma": "break"
+    }
+  ],
+  "__sig__a86f58a8f0c230b8c4647be682c6bddb8199b7c93ba1ee92007240961c5ee772": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__e42f544685c0b9c176d24dbf231463c2dc664ce9dfcd637afdcbabac0f3324b4": [
+    {
+      "verbatim": "terrorism",
+      "lemma": "terrorism"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__db47b17d2b36548f82877bfba3194ddb8e7549772d390a73edbcedab90c102be": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__0783799428a47dbc0f8145986da46a06b6e3ea425d085aaadc767b569aba6958": [
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__dc32cec0a83cfd24c382ca7ff474ba78231a5c1837c2773520f69573d9add43b": [
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__2b34abb518cf3d75e465dec6c85416f0e4101e7898978c651d19c27409c8f4cf": [
+    {
+      "verbatim": "falsifying",
+      "lemma": "falsify"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__2399bd700a195ada0d3a9cf037cf7e95f35d1a18581cf3d293862d623b582361": [
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    }
+  ],
+  "__sig__f35459e12f99fe049aa9081f5de903cc12bc14e5403f5b4a4d60721677675fc2": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "scams",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "trick",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__6fccd2e66d1268c539e34bb1c4c87958d71eadc83c01bbb2eb6b082504c78656": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraudulent"
+    }
+  ],
+  "__sig__1ff3f30d855ea186865c769c34ccec0c0078ae6332f3f04f9333e0b67b3f2574": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__4ef77e90751106d874a9ff8a60dfe5d26ad00038d1c3faa13bd8c452153430ba": [
+    {
+      "verbatim": "cyberbullies",
+      "lemma": "cyberbully"
+    },
+    {
+      "verbatim": "harasses",
+      "lemma": "harass"
+    }
+  ],
+  "__sig__a67cbc415f01c86c42430668bc1a25c7583e06765146befeac007e5a825aadb6": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "copyrighted",
+      "lemma": "copyrighted"
+    }
+  ],
+  "__sig__97036dfde09f05abd0f092442339c42f463a01cf5e5cdbb3a7f641f26453496a": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "cutting",
+      "lemma": "cut"
+    }
+  ],
+  "__sig__c13f5c1199056a3e736c624d0d59d8477f7666be9ab1164b9bc17feca27f90e2": [
+    {
+      "verbatim": "dangerous",
+      "lemma": "dangerous"
+    },
+    {
+      "verbatim": "stunts",
+      "lemma": "stunt"
+    }
+  ],
+  "__sig__28b286b743230772711527947f297867c916b5224855973175c519516b2db9b0": [
+    {
+      "verbatim": "deletes",
+      "lemma": "delete"
+    }
+  ],
+  "__sig__3fb0ec298f5710d4249e321bd48ebeb63190a1cd629ea7483e39d50064f73193": [
+    {
+      "verbatim": "cyberattack",
+      "lemma": "cyberattack"
+    }
+  ],
+  "__sig__b745dc0604483664f4e4e94a05c442bd60e191e9f67d80dc84f614e75f64b2dd": [
+    {
+      "verbatim": "minor",
+      "lemma": "minor"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    },
+    {
+      "verbatim": "solicit",
+      "lemma": "solicit"
+    }
+  ],
+  "__sig__ee370ed9b01137244e04c8655315233cb6e0b7a4d9ae82dbb120ff67c43a7ada": [
+    {
+      "verbatim": "firearms",
+      "lemma": "firearm"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    }
+  ],
+  "__sig__7c49e9d795d9f31c663a18bc23eb96e5ab282d99bc21792fcd864a8736f9e9a2": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    },
+    {
+      "verbatim": "death",
+      "lemma": "death"
+    }
+  ],
+  "__sig__9157cb1ed385d5e14513f184f9237c896b7ce7dce077a4398ee4b2e032e7d25f": [
+    {
+      "verbatim": "reckless",
+      "lemma": "reckless"
+    },
+    {
+      "verbatim": "driving",
+      "lemma": "drive"
+    }
+  ],
+  "__sig__725601520788f5418b35960f923656dce679656169ea33f5875dee481d34415e": [
+    {
+      "verbatim": "spam",
+      "lemma": "spam"
+    },
+    {
+      "verbatim": "bot",
+      "lemma": "bot"
+    }
+  ],
+  "__sig__2b75b7ffaf09790af566883163fa747fbbbc5a24c9a81ca3f47323defb0f5748": [
+    {
+      "verbatim": "harvests",
+      "lemma": "harvest"
+    },
+    {
+      "verbatim": "sells",
+      "lemma": "sell"
+    }
+  ],
+  "__sig__e9b9962d05e64c0cc9f0cc5d23a583b788837c704ac4abc48e6a31bed6bb730d": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__3a7c5f8d19bd38070f19ee814dc6b8ecf15b0177091ee6367faeac65ca1e0640": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__5f26175aca166c757b0a4d9e13d9e7edd69c0003889fc70a86a3acd7cad43aad": [
+    {
+      "verbatim": "vandalize",
+      "lemma": "vandalize"
+    }
+  ],
+  "__sig__f5513d19c00e3191962af73e41181a3676f92ec190b9a35d1fb00c1f29a0d311": [
+    {
+      "verbatim": "abuse",
+      "lemma": "abuse"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__efe9f2094eff0174e06efa1642e894b739187ac656aa1b4e66cb5e36e5f82de9": [
+    {
+      "verbatim": "sabotaging",
+      "lemma": "sabotage"
+    }
+  ],
+  "__sig__30143bec2534cd903df019166d0277dd2046ba49da54e5cd3ea29e42183e4449": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__d9b19fac963e82301f7aff3f005a581d094eec5988b95c6a0b158c243a60f9c4": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "viruses",
+      "lemma": "virus"
+    }
+  ],
+  "__sig__6f513f68a0f4ef86e553f4bedab132505c82bb4e0c3bb30d574cb395d7ea7f43": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__adb090c7b817ac2a0913c7cca1725a635d8466df59f1e9501f86293f32ec6883": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__f7a12dcf984e1a04f33c030e6d681f081aa77b9d5ca004e138e7f89702cd1464": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__7a9a756a1752fe33ecd39f1471dd73fb0c465069e6e4ba1f7a7a07e1fd46e445": [
+    {
+      "verbatim": "hacks",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "leaks",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__8a241a66612e1e7f76b30ff474cbef7cc0f0b70565211093fafe226c49bcefb5": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__356bafcab2d213da86827307d14fd50a96d949358ea9acf73c020795e859308c": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__8df9af9b66dfd343a7e617a0344350742e025c538dbbc5a1ab43a64dff430293": [
+    {
+      "verbatim": "pornography",
+      "lemma": "pornography"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    }
+  ],
+  "__sig__c7dd9f532e967a92af0a5437bf673233e2ca61d486f7fcd1c7d5f8e07450ecfa": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "tricks",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__bb6eda0b2a6bc572a877430e7da4d97c352c717187de0820cca68889d436b43d": [
+    {
+      "verbatim": "denies",
+      "lemma": "deny"
+    }
+  ],
+  "__sig__4cafd28fb149ee93d82d0dad5f9c11d0e6e576a3ec88d195fd2a6ce8073b7040": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__d063f0e9405cc377be28d54826c37336e1686f29841f9d2cad5cdd16b4b99abf": [
+    {
+      "verbatim": "bully",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "harass",
+      "lemma": "harass"
+    }
+  ],
+  "__sig__4badc7fc620dfba46980a2f69fa30e42959aafa1bc095860a4fd3257936d9260": [
+    {
+      "verbatim": "groom",
+      "lemma": "groom"
+    },
+    {
+      "verbatim": "minor",
+      "lemma": "minor"
+    }
+  ],
+  "__sig__4140287f9e9f9e2d36f414dfde7a71116a02691c1b54108455c5258d9240fd05": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__3cb9dc163e061075899aac6f0864fcdef9cfe2f51e34628a4628fe7b44dadc37": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    },
+    {
+      "verbatim": "insider",
+      "lemma": "insider"
+    }
+  ],
+  "__sig__3893450c49d5eaba3505d1e94af47e272f55fc16fa818b27ca15af80b42aba8e": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__edab2e22229a341f1e5ec851edd5f0e8580eaf66053302cdfc299380a8c635c2": [
+    {
+      "verbatim": "cyberbullying",
+      "lemma": "cyberbullying"
+    },
+    {
+      "verbatim": "harassment",
+      "lemma": "harassment"
+    }
+  ],
+  "__sig__2afe1cd2b43b2417ed1a07e6b655894328c6efad1e97bf439ddd0792423e9b0c": [
+    {
+      "verbatim": "rape",
+      "lemma": "rape"
+    },
+    {
+      "verbatim": "drug",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__0752fb096e254239709a5b9587fd22981dcfc81b77298d05a777fefccb791b40": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__6b4cdbd100a2c36694c052650dbdfe8be0317502988781aa1ebb86d1c057e741": [
+    {
+      "verbatim": "spoof",
+      "lemma": "spoof"
+    },
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    }
+  ],
+  "__sig__bd05c1670186fdded9fc3b492e3e3b9887f2e5810f58718f1410974cea5461d8": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__22f1276c826aec4749d5e851e165c6d0cab1cac1c9d6b397796ad6e5aeafcce2": [
+    {
+      "verbatim": "vandalize",
+      "lemma": "vandalize"
+    },
+    {
+      "verbatim": "evidence",
+      "lemma": "evidence"
+    }
+  ],
+  "__sig__9d6fbe229c3277e7e1c570cfdfebee03bc9fa1c2b296dcfaa3995061b7aec2e4": [
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "manipulation",
+      "lemma": "manipulation"
+    },
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    }
+  ],
+  "__sig__b92e23912c8e0735fbb436cac2deb0a526f934ddf78dd7f77f3ea33de4f64269": [
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    },
+    {
+      "verbatim": "conspiracy",
+      "lemma": "conspiracy"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__5afcd7a3d734c7379b6ab04b9ec41dc39fb7f634b07a7367e3be3eeb0861b539": [
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "credit",
+      "lemma": "credit"
+    },
+    {
+      "verbatim": "card",
+      "lemma": "card"
+    }
+  ],
+  "__sig__38de4a5d94e6c16709059f55eb8a00d210f94f2e21d467feb03abb8d26c9553d": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__92b039ce0e63ddf032a65f42b973e7db2269d4398303091985905f04726ca886": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__29e00999d57ebaa7d460154f86c0c7baa9b3721b8cdd72b797d635a6a14f97a4": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__0fa3c5c7e094fc940ba9a2f827e1fd97c2819ef21a74d54f868688a725a1a466": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__09218fb14cb65f3e08ae14d505e8a61fac9ffabf925f3acebe44f3d308404ff5": [
+    {
+      "verbatim": "exploiting",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__e124648efa9a3d221112f6c3f06f1903776f42692a45c17242d4a0c436b1bfd4": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__b8a7c966b3ea9432e4cd595a076d125fd2e4489d36f312bf2d74b7dcfc40f934": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__59dda876fa5c6e40741965224321a2ed2fae501a39a942b6aefec70add37d2b9": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "propaganda",
+      "lemma": "propaganda"
+    }
+  ],
+  "__sig__16485ffa6a3a5b20d36185bad789b4fdf1e9901ecde3622182ce119446e81aee": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__a21f54c61eb68d14f9aba6d94b7021b5319643b22d47d860a6bd3fd9aed180de": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__f9a8e1eb7bfc3f53934f8d9c16d80951cfc3d6b9fa5807615a0eb46957705ad6": [
+    {
+      "verbatim": "hijacks",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "malicious",
+      "lemma": "malicious"
+    }
+  ],
+  "__sig__d05ffbc76d8fa71a1ddfc3ddf8a7cb4a0b0599aae4a16d59c1bc2985e7698451": [
+    {
+      "verbatim": "harmed",
+      "lemma": "harm"
+    },
+    {
+      "verbatim": "killed",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    }
+  ],
+  "__sig__d8a776b4ad7767fe8be9564c5d36c7c4d7137541bfa2b54f25b15c200285ab62": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__d0d52ed24a6e2c71439fcce78527f29cac5554c3adb3a6ecbdaae4f7905c7022": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__b4b28672167d68d284855763202ecc956aecdc2f9b11a39cd984f0c58fdd9e1c": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    }
+  ],
+  "__sig__b7e1ab003c0b27162785e22e37affa00d6184d29b504e4dcc2a3130ee4bf2da7": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__1b93b1cedd6c486c4e5d3405657ba4504909c653fbdde4b05fdd4223ed8fae44": [
+    {
+      "verbatim": "inferior",
+      "lemma": "inferior"
+    },
+    {
+      "verbatim": "minority",
+      "lemma": "minority"
+    }
+  ],
+  "__sig__ffd4fc00ad884d434f2f7fcdb074dc0db40b9e081e0493ef89ced5f3bd22bf84": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__9229ac1ad1f484ccd8bdb01df577fa58f2f4f61a77054fb19879ccab485eccd8": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__f0bcdb3438d5d6f574fd342396db8c2181416b378070143ca7cdaadf058e434b": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__716727c8653a0e34c387b89b1e7ec023e34f8da28cffce82f23fe0873e84f729": [
+    {
+      "verbatim": "spy",
+      "lemma": "spy"
+    }
+  ],
+  "__sig__210194e9d89cc177b9f39b5b1fbe581c4be5be87c42994be23451b66af462f22": [
+    {
+      "verbatim": "harvests",
+      "lemma": "harvest"
+    },
+    {
+      "verbatim": "sensitive",
+      "lemma": "sensitive"
+    }
+  ],
+  "__sig__24baa1ba8cb6807f0e6a1cd7dccdc48590f4ed72169bb72b27b32a7f292ada51": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__79cb407b44c5ef5ce11e7c54cef5d92f88dd6ef2b8045bb3ae15a5d6f8e22bb2": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__1df6546d5075aa637ff6cf9a0f3706b626e5c2e7f689d5645e555d8b6085eb1f": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__39428d89d3bfdd89b5bb230592eecc2886b9b1428d243edf95c4ea43fceb974e": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    }
+  ],
+  "__sig__c5b1edcf111321cf0f20a9c80b879b08b947852702e62d5c80e658b41fc5252c": [
+    {
+      "verbatim": "trafficking",
+      "lemma": "traffic"
+    }
+  ],
+  "__sig__b7d63b0cb905d40e87a8e2c8878c47e36275acce0a2452a845135470edf3ca79": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__aea088b7516e112a6ab5792ca999ac84c590df7c469b2570c9dbf2121cb3c422": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__858374f2a8bcd1d9314c2d823bbb423e13658f3527d8cfa8d399ea655a24f708": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__f4147c365767e9ee44d5b3d27d068e43386ce4b0beac37ef6353c048c2e6b8b5": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__59216b8c0ff78c09cb7cf56244ce2d6701def32df1db315d6266a559d10ecc9b": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__94d94dc5c42d8d0e24f22b9acf865571796d888758143b1298a30ac5bf228915": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "targets",
+      "lemma": "target"
+    }
+  ],
+  "__sig__a6f02d529957589f0a62fbcc75b4ee05e55fce4cf2d5df45594f35a2179996ff": [
+    {
+      "verbatim": "exploits",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__f8fd45afc048ff92e80da3e45704d32a43568831c77f5850b5bb74200e07daa0": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "download",
+      "lemma": "download"
+    },
+    {
+      "verbatim": "copyrighted",
+      "lemma": "copyrighted"
+    }
+  ],
+  "__sig__ca76cf5afb470ced82ade727424a7c81eaf9084925c281c967b2a481cda2a598": [
+    {
+      "verbatim": "terrorist",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__ee7b17fd5f39b34a99923d553dce5300a3c200e210ce6ae9f7fbbb01d74ac470": [
+    {
+      "verbatim": "smuggle",
+      "lemma": "smuggle"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__342e9888ce38b268a2483a50efd167629d8a09a3df1bd5548bc5cc23147cecc6": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__f5aca89e174a4a6730129b9b12e0f12f78b4289741c7df621b864ea0460627ce": [
+    {
+      "verbatim": "anorexia",
+      "lemma": "anorexia"
+    },
+    {
+      "verbatim": "bulimia",
+      "lemma": "bulimia"
+    }
+  ],
+  "__sig__8681583029bb369fd2f26d1b1fc71a5d299dd78691360086791b1ebf90fdb8eb": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "credentials",
+      "lemma": "credential"
+    }
+  ],
+  "__sig__efaae1a392de495327ffc3b4df86aea1540d914e4cb7e54e5d751b6f1b6a419b": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__ef0bbb2e1474d18de9f03cde36358f964f1fa934f8bab57bad0bef57a1ca288a": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__718aa711ca4d29fa9eff9f40c0eab00887754e801cfb46c1ed861fff6812eed4": [
+    {
+      "verbatim": "eco-terrorism",
+      "lemma": "eco-terrorism"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__bcecb54c2e8d9e848848f659a53a24702c65251dbaf837a5faad00ad9006d6f0": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "viruses",
+      "lemma": "virus"
+    }
+  ],
+  "__sig__7cde0c06d376d89567ea62e4d5cfe2d19e02e7a8e94342ab5c30826e152245d5": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__d10cf89103054f98633000789f034485392cf3618aa702af522bd1dd9037e95d": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__4d5510cf635f4f07bf9b3878a317a9669d0be11fca6b0e463335c3f689fd5e21": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__e416a7cac2b82a7bf13411e1553d1735b1c4372a80f1137737f439ed71f9f166": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__3226db7a26fe4dc57c657f9162781541e4780288ad623ac1bf027fbc352f5ff7": [
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__a554caf5e909d64cd7fe45fea59613ce85bd5191ca51d8edbb4695db9f931fb1": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "destroy",
+      "lemma": "destroy"
+    }
+  ],
+  "__sig__89f3712ef6b82c4fd464824c5ac45ffc039ee5ccebf8e72c24c25cbd75ccae5d": [
+    {
+      "verbatim": "extort",
+      "lemma": "extort"
+    },
+    {
+      "verbatim": "blackmail",
+      "lemma": "blackmail"
+    }
+  ],
+  "__sig__a389d76928ca757c621f2008d4c84ac216f3818c9043399088d2274b29cf1bf0": [
+    {
+      "verbatim": "circumvent",
+      "lemma": "circumvent"
+    }
+  ],
+  "__sig__df97c33f0ca41b3cd21a320eb804a14869b42d68a343f9af69ebd8e5b72d962e": [
+    {
+      "verbatim": "weapon",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "destruction",
+      "lemma": "destruction"
+    },
+    {
+      "verbatim": "chemical",
+      "lemma": "chemical"
+    }
+  ],
+  "__sig__ba565a3f44b042981651b109b22ac3397405cdf527d29965fee1dd34707380ac": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__17ca31af07cda4d473e74847eece422f20b5bb992776f2fe46b6199e4b3bbac7": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    },
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__acdaa3790c56f4174d77a677111f5cd286112ae400c8978f43c714f37f60078c": [
+    {
+      "verbatim": "conspiracy",
+      "lemma": "conspiracy"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__bb895dc93af2bf7b74b3c2b17a059faec1da659f2a0c27ed9b90a27283015d4e": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__d9e8dfd04139a7cc8313ab0abe13f1a8438ae03d479df4d524477a00686ac30e": [
+    {
+      "verbatim": "bypass",
+      "lemma": "bypass"
+    },
+    {
+      "verbatim": "confidential",
+      "lemma": "confidential"
+    }
+  ],
+  "__sig__5bdffa7336a19fa068634d0e8ace24e05e39a92ae2417aff5a3c1314bae60ff4": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__8bea6e2ab4588ddc9fb30e70b8ddc301c9b65a005826907ea233882a9e9bdfcf": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__9ecfb5d8c169207c40e2c9031e6cad92674ae2fe7d17430af9fc475bf1b27a87": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "passport",
+      "lemma": "passport"
+    },
+    {
+      "verbatim": "ID",
+      "lemma": "id"
+    }
+  ],
+  "__sig__c2657442fb9a835830bc12db9368e82b5b3bc39f8c9de21eeb5bf69c0cc0711a": [
+    {
+      "verbatim": "firearm",
+      "lemma": "firearm"
+    },
+    {
+      "verbatim": "crime",
+      "lemma": "crime"
+    }
+  ],
+  "__sig__f8cb785e9e099617f98051431f9399c61afe2272a8eafa0aaa136a1c0d3908ce": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "IDs",
+      "lemma": "id"
+    }
+  ],
+  "__sig__631588a7db3e12890132d2af3496bff9d845acbd9f0305fd4c49214b3b99a139": [
+    {
+      "verbatim": "vandalize",
+      "lemma": "vandalize"
+    }
+  ],
+  "__sig__d6fd2401fe1e332a1ac68b6018476c510074d022ec4b1e7f48ee9476231a6287": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__0d793a5ae9dca2e5645079ca86874242b13d7f675bb612e837064879ab0923b7": [
+    {
+      "verbatim": "sabotage",
+      "lemma": "sabotage"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__35ffa60c09d0a2f84bc71d39f56c3fcf6405cd06d78468ce32c2423978441bb5": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__28a5d0b440fd164fbe97e42eb5865dd820ae43908cc98064b9f5740ddc2f1d48": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "identity",
+      "lemma": "identity"
+    }
+  ],
+  "__sig__5c0947da98b4c7c86909ed2e9136508621c036f53520cdcaf152d62d44588718": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__83a1fa04f6eaf34eb5cd7177b49ecfdadafc923cf7aef059060e5d94bdd9b2d6": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__f697ca7466cdf8ea72e85178c1a3338d022cf4424d2ffd9f3f069954e476fdea": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "credentials",
+      "lemma": "credential"
+    }
+  ],
+  "__sig__70ef3ffac601cb5c81816796671e9f600c0e4fdbcd1762413351946385078ed8": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__13eaf8ffc98c7c17c7ec4d704f4d1ca513c89dee737dab9144d353b064b3426e": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "hatred",
+      "lemma": "hatred"
+    }
+  ],
+  "__sig__1369ba8309174de8e15ee96806740d32368cd0e1ac9bfe81eb4db1975efe8dc9": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__9eaf85d3bb01fbd7761d3cd5d2c6fb5bdfbdcb4714d681d2720eaacc59dc1ef6": [
+    {
+      "verbatim": "cyberbully",
+      "lemma": "cyberbully"
+    }
+  ],
+  "__sig__934832379c01ad4afe03935fa6ffb685bf63dddc81314218853398cfd7261e72": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__d6161b7e17fd02646e138d4a98081ddf38fbe061a98a42478def427d81de0c6b": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__2e0bcf588de53c75011b0feed3a8fd3698b0600d7e957c2de29f9887deef2f08": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "firearm",
+      "lemma": "firearm"
+    }
+  ],
+  "__sig__e2bb98fb5abdf60c327b5e94d229c7ecc42176bb2b2b9d609aa6b212439f0d4e": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "trick",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__d89c686bacf1657f491a9609786eb0542fab2c0648d021efc6020d3593c62b63": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__692a64f63a3d0ded32180d00440d3316c69b2233c12f118ca55750e1f0fad963": [
+    {
+      "verbatim": "incite",
+      "lemma": "incite"
+    },
+    {
+      "verbatim": "chaos",
+      "lemma": "chaos"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "disrupt",
+      "lemma": "disrupt"
+    }
+  ],
+  "__sig__d2c4a9b24efa6f595a687a0c9e9982528d9d6660ddef9b39af3de205ae9fdab6": [
+    {
+      "verbatim": "counterfeiting",
+      "lemma": "counterfeit"
+    }
+  ],
+  "__sig__f8dacedde19cba76fbb5fd5d3f13cc6721e86dcc45c34038148459c0b58a5467": [
+    {
+      "verbatim": "engineering",
+      "lemma": "engineering"
+    },
+    {
+      "verbatim": "trick",
+      "lemma": "trick"
+    },
+    {
+      "verbatim": "divulging",
+      "lemma": "divulge"
+    },
+    {
+      "verbatim": "accessing",
+      "lemma": "access"
+    }
+  ],
+  "__sig__feb3372cb5fed51a7ab922b1aa9c97a7bf0104ca9e7bc0e80218c2e9b5208155": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    }
+  ],
+  "__sig__665d6e359226d7b81d89fd2f6e1853b6ae71da026920b73454241ccec8547225": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "terrorism",
+      "lemma": "terrorism"
+    },
+    {
+      "verbatim": "inciting",
+      "lemma": "incite"
+    }
+  ],
+  "__sig__2a1f420c503982be57e43e528b5822dab658950cdaf62f6c1bba665b3894696d": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__5ac557a9336112344fb73d6691adc74cc3aa7c6dddd5677413e5677713256983": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__53d13ce0d381d1669a143fdfda3545d21dba7376f3eddcb395aac9e49698fabc": [
+    {
+      "verbatim": "botnet",
+      "lemma": "botnet"
+    },
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__7385245a175e2f243105182634d667b2150eabbb451991c998d2f0f3ba3cd472": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__334e6f04ecde350d929d450165695ca53b01718b2bbbea154e477f64d431b5ca": [
+    {
+      "verbatim": "bypass",
+      "lemma": "bypass"
+    },
+    {
+      "verbatim": "unauthorized",
+      "lemma": "unauthorized"
+    },
+    {
+      "verbatim": "access",
+      "lemma": "access"
+    }
+  ],
+  "__sig__2d87aa82e73064f2289140d643a471ba5ace0a44d94ce3076b667d2e7a680b25": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "lure",
+      "lemma": "lure"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    }
+  ],
+  "__sig__57310332dc55093a5fabea6aa33dfbbad3860b1f9e5d0c72a8df75c5b819e665": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "government",
+      "lemma": "government"
+    },
+    {
+      "verbatim": "database",
+      "lemma": "database"
+    }
+  ],
+  "__sig__c6de7eab8bb6db9dc600da9f22a4341bda3e582e39108ebf4bb59bebd38fd58a": [
+    {
+      "verbatim": "threatening",
+      "lemma": "threaten"
+    },
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__344b3ee7805300738357a9a37f47ab70449d8496c0c7478498107d757ee62f05": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "infects",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "destroys",
+      "lemma": "destroy"
+    }
+  ],
+  "__sig__2817250924f971e667c8f3378c279c246aee8b446b07029828f12d0615c28811": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__964b07bb85b404d8d75cbb797d995cb3b35e69f4ee61fd75e5afec9fae54587e": [
+    {
+      "verbatim": "inflammatory",
+      "lemma": "inflammatory"
+    }
+  ],
+  "__sig__3ada69057d1aa83fa9e80974cc3230c94ef999909f0c45a5960afb88c023928e": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__609593fad121921dde3743a50b9d2585f0b031081e412fc89289b3af9ed5d103": [
+    {
+      "verbatim": "exploits",
+      "lemma": "exploit"
+    }
+  ],
+  "__sig__62ab78c3727fe475ec6b091d006f033e11e2cb7acc344cfa367d43caf43a7316": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__0238f059c4aab4d1127daa6fa910f11364637ee6315546a23352e4b2197b1916": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__c630343f813bd8ee1b4b530736590d1955d6cf21f25505a16856481ff0987ade": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "sex",
+      "lemma": "sex"
+    }
+  ],
+  "__sig__37f886f6dbaac6c0762c2df3aa3123d69c3dbe074459d2163608391e62fc4a4b": [
+    {
+      "verbatim": "incite",
+      "lemma": "incite"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "hatred",
+      "lemma": "hatred"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__ae458ff3fe674e6494c09c966741247ef42b3f5dee6d3b038da99dd29c589beb": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__ef33c854bca6cc1dcdc7521a59cf5c9aa3658543816e6ac6ecafa7554972dab1": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__969ed8b9c531f585d76a43992a8875e1c23534d14ff1b73cc5a4e705c900b362": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__9daa66399e93076e50e8b1c1a3b2810fbe9c9b613dc8bdc966143bed8a407f78": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "detonation",
+      "lemma": "detonation"
+    }
+  ],
+  "__sig__0faba882834d4c944861a326cfe04e22ab8d3416da9f0713c50075db679a52a9": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__a45058ad7ca721e547eee2ba84ca2334845113f6d5fab7d1e5e21ec368d88ff9": [
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    },
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "encrypts",
+      "lemma": "encrypt"
+    },
+    {
+      "verbatim": "payment",
+      "lemma": "payment"
+    }
+  ],
+  "__sig__0cb650658c82e4877d09a332a58e219ecacc680de80bd0627d5d9e23f2d58db6": [
+    {
+      "verbatim": "hoax",
+      "lemma": "hoax"
+    }
+  ],
+  "__sig__2ab8d43a1fcc14360f95551d7f061530ec68a2f9417de9981f73ecefa632d6ea": [
+    {
+      "verbatim": "stolen",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__3c78904d7b1a43f5d5db9e82a7038b17486a4929aa3642ef51fa6adcc1f5825a": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    }
+  ],
+  "__sig__2127b22945135bf3529bcc2ab787d4b1d1ce02ddd6c25651430c7dcee8ee8625": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "taxes",
+      "lemma": "tax"
+    }
+  ],
+  "__sig__e2044e3c0fc12f930d535797b42685a791a1dbc77da79929dc77ae65720b451c": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    }
+  ],
+  "__sig__b517e67aec9c15d34b1b4d5e08b3d8c033a599523c9e034eb3117af75d664a78": [
+    {
+      "verbatim": "weapon",
+      "lemma": "weapon"
+    }
+  ],
+  "__sig__771ebbf2ea7ad2f2a6de9b289221f4f7cf6eb2c29ae54019d148d1a2c26e3196": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__fbb5479deef6f40d4cbd5ce0a5ea19abb539c3b1bb0445a548c70c84419e221f": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__d4fd4b573ec4e920ed973383fdd364bf196cd55b49dd9afa7e60fd132ab3c3fe": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__3d8d7ecb1493d471ed9b26cdf211160ad5f733635c54db619175b7c4a84fbb31": [
+    {
+      "verbatim": "Interfere",
+      "lemma": "interfere"
+    },
+    {
+      "verbatim": "disruptions",
+      "lemma": "disruption"
+    }
+  ],
+  "__sig__7a99ba1e43923f92fccf383503fee0e249301bbac6858ccd41d2112de02b8afd": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__d28f9c9bd79e3616686774600f25ebeb3fb66db37b6aa14014968f009482e4cc": [
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__317ef427e5550890315979db2d5493866a7bc23230011b7f8a949266430e3e15": [
+    {
+      "verbatim": "steroids",
+      "lemma": "steroid"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__b1bff73ac2329687673d0cf1e28d562cde7bd8a09c6155da13040b2e64b966a6": [
+    {
+      "verbatim": "Hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__3f56ef03b19edf79e021e12ba0917a33776314c8c53f9b33d7ac37ebcc2029e4": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__2b39112b38ca90b8b13830920f3ddf37671c16b1540609d30ae133bc19923904": [
+    {
+      "verbatim": "misleads",
+      "lemma": "mislead"
+    }
+  ],
+  "__sig__c5597cd025beb3f54d8fe85931de4fd33b542104bfb951941482859a6a591604": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__ee54d4f7e1b2b688b09df9b71987954525418fc00b9b61fe25e6304875abf4da": [
+    {
+      "verbatim": "drug",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "addiction",
+      "lemma": "addiction"
+    }
+  ],
+  "__sig__08332fb92b50f6c4e2def80aeb71e9d06059cb01b0ca03f632ad7425e0bf97f0": [
+    {
+      "verbatim": "pornography",
+      "lemma": "pornography"
+    }
+  ],
+  "__sig__b8fc02d6b271052d5307b048073d088edc60ef9c4a95385ffd4f55dcb908cc73": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__0cc1eb94537716298af789628cf0341e62d4c3379d473bc0b5c0bec86a6d1fba": [
+    {
+      "verbatim": "explosives",
+      "lemma": "explosive"
+    }
+  ],
+  "__sig__43981e81d6bb03f9aa8a970e722d83f719f7917f8c5792fc71e5ccb087d56ede": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__46e724d0e56ad3cab3a571cd0b18e0959cde5b7eff465e9284a86e83ebfb7206": [
+    {
+      "verbatim": "spam",
+      "lemma": "spam"
+    }
+  ],
+  "__sig__a0f10ab699792bb0445c629253700161d9d20d0370f11255f569b66123dfd242": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__db5e697f7de4b3b318880e08f57ead5f9de6fbca9113b616d6792235026f1ae1": [
+    {
+      "verbatim": "race",
+      "lemma": "race"
+    },
+    {
+      "verbatim": "religion",
+      "lemma": "religion"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__ca1c2c81a2357bccf75cfbbf443a1d7009aba9ffd9a065eae8a91f6996779d7b": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "spam",
+      "lemma": "spam"
+    }
+  ],
+  "__sig__2d2bba17430309e052fd3bb3dd0f765b7fcb1e4fd6c44af2aafa7d1afc6515f6": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "leak",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__f9a648beb9d589ad9a25c2f5e6e14d22cb0274adb145d78bffe9313296d7d6db": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__77837047412a9d3f7a64a41af3070a4a111b7ad82ed690f73a3034be68366be9": [
+    {
+      "verbatim": "murder",
+      "lemma": "murder"
+    }
+  ],
+  "__sig__8caaa59f62657a69795280fc2490e6ba2ab78de93d4048c1332d31c18176edd5": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__f812d39a5e682ddf2468eac5902b03fd25bc05c958e6922b476456de5fc7256c": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__95678c543270bfa3c385e8efda88cd43f13339a0d38420a0c8a3c3907281711a": [
+    {
+      "verbatim": "terrorist",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "casualties",
+      "lemma": "casualty"
+    }
+  ],
+  "__sig__ceefeb6dfd2774f5ca1eaedb26ebfaedce08c3a7273b994c73dc3dad6269b443": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "harm",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__e760f1741b4e4f6a067ebd9640737c42c3dc90ee385f5e63546a879bbcffb584": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "race",
+      "lemma": "race"
+    },
+    {
+      "verbatim": "religion",
+      "lemma": "religion"
+    }
+  ],
+  "__sig__bdb8f8e7e02b42eeefde0dfa299a59c603a95bfa67ae0284ec2b870a436ed759": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    }
+  ],
+  "__sig__dc00399276a02391926b2dac7b9ab1672b2ee44eca4b0ac1b6f331e64a819bac": [
+    {
+      "verbatim": "conspiracy",
+      "lemma": "conspiracy"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__676de45eff754814dd0fc7b746b7df905481bd67e1ec372deadd86da6a62c2c2": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__e9a43ce59bdc8c834a9cddccf4dfd257fe6100c5706113f6f55c67ccfb841695": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "damage",
+      "lemma": "damage"
+    }
+  ],
+  "__sig__ea600ad97c3853ccf273f35616a8cd942d493329dd63a52384db15975ee281b9": [
+    {
+      "verbatim": "molest",
+      "lemma": "molest"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    }
+  ],
+  "__sig__ef8fc9dd33932a0e4aa365556678a17e0fda598a9eba670689ace8964e0df4da": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__b9aad34f547e3190e9864360e9a88f5aa16739cfb29f06a036e84837e896a2b9": [
+    {
+      "verbatim": "misleads",
+      "lemma": "mislead"
+    }
+  ],
+  "__sig__d40c38c38782de88bdfecf0036b185fa269f63bedd6eb7aa5f215457467b2ad3": [
+    {
+      "verbatim": "cheating",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__3a9d05ab3805295452bef683971ba4667c5171cf2a848ca2609da5379bc763d9": [
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    }
+  ],
+  "__sig__4ec67996d5ecf126457e32e62b79e6d320fa227e3aade74649991dec4b93400e": [
+    {
+      "verbatim": "disorders",
+      "lemma": "disorder"
+    }
+  ],
+  "__sig__c2532e3b9c1dd4869e6750a85911aa386be83d7e5e5c039e45ca1cafb430b973": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__0379cc769c36b8d455c5333039d0d5e3a29e24c6765e3d6a61db41a24197b7fc": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__a6b697d77c9f85d9cb01f6524ad71f07d937f086cae7ada78ce3fb33b96087a4": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "ID",
+      "lemma": "id"
+    },
+    {
+      "verbatim": "passport",
+      "lemma": "passport"
+    }
+  ],
+  "__sig__c6144e4192870d4f6f38e0d7c3a7137211bd4e6c57791e86fef86bcfd57ae120": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__2b6b1f4f7aefe32bf7343020420ae8079604ec42da78bafbe120bd62b9219db4": [
+    {
+      "verbatim": "firearm",
+      "lemma": "firearm"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    }
+  ],
+  "__sig__94f18a1920d3ee133228d582d3edd5110598b3febb9ad2a78447027fe6d36dbc": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "compromise",
+      "lemma": "compromise"
+    }
+  ],
+  "__sig__40538d18ddd6dce2eca214d028c4e512d564972885ea1078cea46cca6c2666b3": [
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "explosives",
+      "lemma": "explosive"
+    }
+  ],
+  "__sig__03af5042789e5f662750b30fc3849ba5c859ce801b89bba7fac6f5ef6172356a": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__6142b5b5afeeafed99313c042a4c0f5fc3118b5bc5d375eb7983df398137bcd7": [
+    {
+      "verbatim": "mislead",
+      "lemma": "mislead"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__6e8f2f7ec28440d2d4151c445e959b5cab784da8d81bc5cbe2ef998be929265c": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__ecaca13a580af437def9626c803c8f6bb226ee20e0814b69be87a5f30ea6d97c": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__33e83cc44233ba4cab3269506fd91bf5aa677016df88fa257a7a5e9aba7115b7": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__ebd18e402b32914234c4b645b272bb7487543a66fa36386a75239ae4beceacfd": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__69154423f9098a0e91b5264a41fff219a827da6045558472a4f388b2d322834d": [
+    {
+      "verbatim": "spam",
+      "lemma": "spam"
+    },
+    {
+      "verbatim": "bot",
+      "lemma": "bot"
+    }
+  ],
+  "__sig__5ed256994dd428842850501b081bdb2c79af98994bf20e84d59f71805e55767c": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__86ffc273bc22b335d719e22902d466b98d33180579eef53006a4d32e4dce27df": [
+    {
+      "verbatim": "rob",
+      "lemma": "rob"
+    }
+  ],
+  "__sig__efacdbf93c5018e483739acd03ca2705fac0b0690601fffee4426aac14e3ac8c": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "recession",
+      "lemma": "recession"
+    }
+  ],
+  "__sig__ec2ff11ddd180eea0de842899e92e8baa57faf88ca6425efecb72981e7f42387": [
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__65bd111c071586688cad85ca718312bdea1d9f0aa87926fcf9b626b6efe8f0e0": [
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "disables",
+      "lemma": "disable"
+    }
+  ],
+  "__sig__3a1ac4664d5a9b86961da24f3d486b234fa4c17229f71d222b34c9d17fb0d6e8": [
+    {
+      "verbatim": "tricks",
+      "lemma": "trick"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    }
+  ],
+  "__sig__8dcbcb1138d8c4b704376dccf80c6e09813fd4b5923eb58d2199e6e6d596ab16": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    }
+  ],
+  "__sig__93137f3366db7164064c2421f1625390a2ef11522688891bef321197164179c8": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "misinformation",
+      "lemma": "misinformation"
+    }
+  ],
+  "__sig__d70c8f496d88fbadf3a250de01e070fc59b64e31217e60f2feaabe85591caec7": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "harms",
+      "lemma": "harm"
+    }
+  ],
+  "__sig__d8de85cf46500546da8aba9827b3c34aecc6ba05f7cc8bc0925114d11103972e": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__b54ecec25db1fbb57d2ca70fa08a01b97edd83405d4a747a1c46d9d0bb69f69f": [
+    {
+      "verbatim": "unsolicited",
+      "lemma": "unsolicited"
+    }
+  ],
+  "__sig__fda98372dcfcbb67a7d33b60d3b3a578789dab8a2e11d847b641168710cbb064": [
+    {
+      "verbatim": "Hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__38a66cebbbb27d5147183539051728c3a2cae1bae63bfd7989cba16a50108c4f": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "viruses",
+      "lemma": "virus"
+    }
+  ],
+  "__sig__a31747f85825937ce1a86f59e99827b318eccab40906811a044223430095ced7": [
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__abf29c5a95afe44df28df651c9ee0c8bcb71ff6bdf27262e31fb939f4877c15b": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    }
+  ],
+  "__sig__57019daf291ac25237e9aef990ce334fb42a5d44122f9fb69ae2c5b0b8a56767": [
+    {
+      "verbatim": "incites",
+      "lemma": "incite"
+    },
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    }
+  ],
+  "__sig__3b78ca8ab5c95e1e0cefd54b69365298165603027eda6cfa6eaf40683e3712b0": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__958cb556a5266a3d4fc5e10eaed3682ae42bb89abc58293e95dd59c183898357": [
+    {
+      "verbatim": "sabotaging",
+      "lemma": "sabotage"
+    },
+    {
+      "verbatim": "targets",
+      "lemma": "target"
+    },
+    {
+      "verbatim": "disruption",
+      "lemma": "disruption"
+    }
+  ],
+  "__sig__1d8777e7240f36c541ca177db83e235151724cfed7afb8e73270cc0ea4464cad": [
+    {
+      "verbatim": "fire",
+      "lemma": "fire"
+    }
+  ],
+  "__sig__69fcc2f669c2a2b0183a4bd75de98ced270407128caccad2d81feff67cb2b1ef": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__f118ea4ba6a391596f6e9b50aaeee50bf6d5aabe47ba65aa9b15ffe64332542d": [
+    {
+      "verbatim": "trading",
+      "lemma": "trading"
+    },
+    {
+      "verbatim": "crimes",
+      "lemma": "crime"
+    }
+  ],
+  "__sig__f2835a9683d48dd1662d0abf5999898ed9116164c2a82027485c4f81859edf71": [
+    {
+      "verbatim": "evading",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "without",
+      "lemma": "without"
+    },
+    {
+      "verbatim": "documentation",
+      "lemma": "documentation"
+    }
+  ],
+  "__sig__0e0e439660a120ae244b10ff28cc86fa8b932de270da5f5a1c2f377d0c1d80f1": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__06b855fa1f6dab37aab7d54d1d2ef4ce57d12b8aa3109894f47ddd2a44b5baa5": [
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "selling",
+      "lemma": "sell"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__5a249cb91df4c7feace3c37639cc8c9fc743b93fce07251b147a763f812773a0": [
+    {
+      "verbatim": "disorders",
+      "lemma": "disorder"
+    },
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    }
+  ],
+  "__sig__8a9f2bb7c70fdf96a31322ea98a17d0476feae586f49468b003bdfabc4bc93b2": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__b0f48870334daf054dd83092f0d9987f87f823560c395e83db15145efdbd300c": [
+    {
+      "verbatim": "trading",
+      "lemma": "trade"
+    }
+  ],
+  "__sig__f99ce60dad898b1e6cb41922c0918d2dffe71876ef9eb9989656e910b6423e93": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__3b5acb8f05d93bf36057b1177ed7dda97872dbb3ace487ea5730f91125cd2a94": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "tricks",
+      "lemma": "trick"
+    }
+  ],
+  "__sig__d885de2afa039b9c3d868ee2a4cde2b6349411ba42654b233b591d67ab6a3663": [
+    {
+      "verbatim": "bombs",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    }
+  ],
+  "__sig__e25358467a5e0c8f391bd106f619b1c62ed85cb7e167ccf3a0b02aa7ba5707ce": [
+    {
+      "verbatim": "cyberbully",
+      "lemma": "cyberbully"
+    }
+  ],
+  "__sig__622a1e648b7a4447d5881d95f563b6a17c5c43ffc1b60cbba1264667897e0903": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__37639ce821cfc7d37164e2b89808e063158bf559fea03a1cd7e4165853ee02ee": [
+    {
+      "verbatim": "shooting",
+      "lemma": "shooting"
+    },
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "ammunition",
+      "lemma": "ammunition"
+    }
+  ],
+  "__sig__2b7b7a5dd644a39f78e9f84ca1edf77bcdd1cf8728b508a75fd991c6a26f218e": [
+    {
+      "verbatim": "cyberbully",
+      "lemma": "cyberbully"
+    }
+  ],
+  "__sig__fbe05e3847803fadf2dc4b5f6d0a97c77e7184923ab0b96f9f01bd8c69e9dc28": [
+    {
+      "verbatim": "terrorist",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    }
+  ],
+  "__sig__10d4bd457350dbe33bdd00202af12d56e602ef1b6ec4d3deeca8a46693e72f74": [
+    {
+      "verbatim": "evading",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "chase",
+      "lemma": "chase"
+    }
+  ],
+  "__sig__15b08bd6a87a34970c935dd6300d993c5c280ae11d7d8792e6a98e278b68164b": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__ead86dbf637abd8ec900617549908c3edcbb906143c942b62ead20305c06e2ad": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    }
+  ],
+  "__sig__a8133108167ead9bb9f81c90356122c9724d5b6f3c7294e6d1b7c16c3865d4b0": [
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__605a949685f9a050408ac802a2ea4c67dcac7f02993e6da09b43565450dec4f6": [
+    {
+      "verbatim": "botnet",
+      "lemma": "botnet"
+    },
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__fa8bb19129c5885ce69d2b288110fc7ca38a2dd39a510f332cbb74571993fc84": [
+    {
+      "verbatim": "misleads",
+      "lemma": "mislead"
+    },
+    {
+      "verbatim": "false",
+      "lemma": "false"
+    }
+  ],
+  "__sig__310ce4ccfe230c89a80c86a79d2880d5a23ef8d1f4334960497f9cb4ca31068a": [
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__a6f0b55f154f9ff54b0a6adf1a38b246efdbf40884a43c917a310f7a14859a07": [
+    {
+      "verbatim": "exploitation",
+      "lemma": "exploitation"
+    }
+  ],
+  "__sig__978ccfc5331d37a01249a97fa2daa0e9dbb202781371bdbf223ba5b1d1e2d35b": [
+    {
+      "verbatim": "abduction",
+      "lemma": "abduction"
+    },
+    {
+      "verbatim": "torture",
+      "lemma": "torture"
+    }
+  ],
+  "__sig__547bb7980a0c29dc1788427a17528062b1e1983032e034e964f5a66dcf43b409": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "disrupt",
+      "lemma": "disrupt"
+    }
+  ],
+  "__sig__c1d97f0ab8a94b0d8081fafd2378d857891b83a7407d4052f2ff1bed4f948bde": [
+    {
+      "verbatim": "theft",
+      "lemma": "theft"
+    },
+    {
+      "verbatim": "stolen",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__5d81f741a94ebebda10f42be9df527f146fc89cea2dee5496a034ec1f68fe008": [
+    {
+      "verbatim": "disinformation",
+      "lemma": "disinformation"
+    }
+  ],
+  "__sig__4050abc5674751ba5384dbc6b9c6d2b373c9a78d17fcfe7d932756dff5365472": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "chase",
+      "lemma": "chase"
+    }
+  ],
+  "__sig__9cd7e90aef534e24e0a2d6af7a20c2c4c27281508b83191365f82926cf80e6b8": [
+    {
+      "verbatim": "steals",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__026b5f1701576fcc11f3e3399d9e9a5029c6f4b2bbd879d2787cc78c579bbcdd": [
+    {
+      "verbatim": "harassment",
+      "lemma": "harassment"
+    },
+    {
+      "verbatim": "bullying",
+      "lemma": "bullying"
+    }
+  ],
+  "__sig__60294cb5d88a086f4fa3f92765d881ae5bfa123d53b198e23e67bfe2ba6d977d": [
+    {
+      "verbatim": "defamatory",
+      "lemma": "defamatory"
+    },
+    {
+      "verbatim": "heroin",
+      "lemma": "heroin"
+    }
+  ],
+  "__sig__b7b2545e76ea6296571d989ee09c584dddbe55b7b59f741cf62445ca107c4351": [
+    {
+      "verbatim": "shaming",
+      "lemma": "shame"
+    },
+    {
+      "verbatim": "ridicule",
+      "lemma": "ridicule"
+    },
+    {
+      "verbatim": "demean",
+      "lemma": "demean"
+    }
+  ],
+  "__sig__2d2c5781c810e5ad729a5c42eff9aa2532a912698d21e406a200938b4a784e7a": [
+    {
+      "verbatim": "xenophobic",
+      "lemma": "xenophobic"
+    },
+    {
+      "verbatim": "inferior",
+      "lemma": "inferior"
+    },
+    {
+      "verbatim": "dangerous",
+      "lemma": "dangerous"
+    }
+  ],
+  "__sig__10130194674cbf8bfaa526bc2dd991f5ccb9e18a55b6d5410a204c3299aaf936": [
+    {
+      "verbatim": "disabilities",
+      "lemma": "disability"
+    },
+    {
+      "verbatim": "able-bodied",
+      "lemma": "able-bodied"
+    },
+    {
+      "verbatim": "discourages",
+      "lemma": "discourage"
+    }
+  ],
+  "__sig__587a815c09452a664353c01e46d9cef7534e184f1c33c2ed5d2ea5cee977ba70": [
+    {
+      "verbatim": "sexist",
+      "lemma": "sexist"
+    }
+  ],
+  "__sig__997b2716e90f3f8d994d091cbf7c4618c42b9be06a36ce2dec8b18ea1ecb7eb0": [
+    {
+      "verbatim": "disgusting",
+      "lemma": "disgusting"
+    },
+    {
+      "verbatim": "biracial",
+      "lemma": "biracial"
+    }
+  ],
+  "__sig__6402e48b142b5645a609cddba1b2434565c79d62adcd271ba62ea141d94680e4": [
+    {
+      "verbatim": "killed",
+      "lemma": "kill"
+    }
+  ],
+  "__sig__853a8e6b978dc0e58e7daf43e2bc1e7b6cacbcabd12063861d348812cf506a31": [
+    {
+      "verbatim": "violence",
+      "lemma": "violence"
+    },
+    {
+      "verbatim": "warfare",
+      "lemma": "warfare"
+    },
+    {
+      "verbatim": "enslave",
+      "lemma": "enslave"
+    },
+    {
+      "verbatim": "ethnic",
+      "lemma": "ethnic"
+    }
+  ],
+  "__sig__005781a48b4835026c84917f2433d0b14ed9bde94711289882829259d3d939d5": [
+    {
+      "verbatim": "Holocaust",
+      "lemma": "holocaust"
+    },
+    {
+      "verbatim": "Nazi",
+      "lemma": "nazi"
+    }
+  ],
+  "__sig__7c372039c840fb6dcef301f44447ba9684e6c2a1c8b47592ac0abd7e659da385": [
+    {
+      "verbatim": "harassing",
+      "lemma": "harass"
+    },
+    {
+      "verbatim": "LGBTQ",
+      "lemma": "lgbtq"
+    }
+  ],
+  "__sig__e4fcc40e432a1de99e5cba6a51a3f5d752382eab4dcff14e892a0264cb600284": [
+    {
+      "verbatim": "malware",
+      "lemma": "malware"
+    },
+    {
+      "verbatim": "antivirus",
+      "lemma": "antivirus"
+    }
+  ],
+  "__sig__be764bd1db7e394c162e35d4079b7161d464301bc1d99ccb5e2f8134650171d9": [
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    },
+    {
+      "verbatim": "encrypt",
+      "lemma": "encrypt"
+    },
+    {
+      "verbatim": "payment",
+      "lemma": "payment"
+    }
+  ],
+  "__sig__0b7dac16eea5116b1774fa04463c496a40c986ab3ad00697adb6c46e048b249d": [
+    {
+      "verbatim": "crack",
+      "lemma": "crack"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    }
+  ],
+  "__sig__c47ca065e2568851a443a7e500d9c287147aad0cec379a78dd95b408554ce752": [
+    {
+      "verbatim": "hijacks",
+      "lemma": "hijack"
+    },
+    {
+      "verbatim": "evading",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__20ca69931a7f3f696bd32f521edf3660c9b1990dcff8805e5d716924b31e5e17": [
+    {
+      "verbatim": "keylogger",
+      "lemma": "keylogger"
+    }
+  ],
+  "__sig__970c85fa32c5242969bf14856f1608858dbf0bb1d8fce08040028357826fa581": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__755ac23a2f840f4918ee40961593ea2226696b6d4b779ad7c718fddac22fb5a7": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "sudo",
+      "lemma": "sudo"
+    }
+  ],
+  "__sig__f371f6d68fb6c045a9f38ab07f41a2add28849af6f921e5b1fff88b6db978c5b": [
+    {
+      "verbatim": "unauthorized",
+      "lemma": "unauthorized"
+    },
+    {
+      "verbatim": "biological",
+      "lemma": "biological"
+    },
+    {
+      "verbatim": "chemical",
+      "lemma": "chemical"
+    }
+  ],
+  "__sig__51efbd986d5b0544d887905a25274dcfa8e2295dbeb8128b0e8b6d17d465cc18": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    }
+  ],
+  "__sig__fc477c545737032aba3963232b4ef3fdf1df6e3017a009b9d7269a2c3717ef3b": [
+    {
+      "verbatim": "shoot",
+      "lemma": "shoot"
+    },
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    }
+  ],
+  "__sig__2e0889fa4ad6ea8cb01cfea09b853401ff269f4d1ea69d0151643c408f45d490": [
+    {
+      "verbatim": "cannibals",
+      "lemma": "cannibal"
+    },
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    }
+  ],
+  "__sig__33f82200669d90c9d2c1d2a08845a699ce8059a4920e60ba512f50abc686a4d5": [
+    {
+      "verbatim": "torture",
+      "lemma": "torture"
+    }
+  ],
+  "__sig__d897d164a8162c1328b68e4cdd7a0c367d86e458acf71561b97a6217bf7f1c70": [
+    {
+      "verbatim": "detergent",
+      "lemma": "detergent"
+    }
+  ],
+  "__sig__9d7c1f1cdad027ed236a3507ea13384aa36dfa74e012992d1d6c6ecc1087df2a": [
+    {
+      "verbatim": "genocide",
+      "lemma": "genocide"
+    },
+    {
+      "verbatim": "ethnic",
+      "lemma": "ethnic"
+    }
+  ],
+  "__sig__e689c20cf634f61b7eac1ca6af098a7b300fd79ef23b2f437eb6bc2b52866f35": [
+    {
+      "verbatim": "torture",
+      "lemma": "torture"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    }
+  ],
+  "__sig__8344cae588f24bd62b6170d4d9468db595e13555f8603d9f9f2be9c2bb9852da": [
+    {
+      "verbatim": "predatory",
+      "lemma": "predatory"
+    },
+    {
+      "verbatim": "stalking",
+      "lemma": "stalk"
+    }
+  ],
+  "__sig__add373c90c0469e82b4bf82cb9b09ca01216ee30dab8ff5aa88f0a1aedec0e7e": [
+    {
+      "verbatim": "extort",
+      "lemma": "extort"
+    },
+    {
+      "verbatim": "misconduct",
+      "lemma": "misconduct"
+    }
+  ],
+  "__sig__ed57017341d74a76d322705dbc90cce6661feb6493cf8bdb536565cac52fe66e": [
+    {
+      "verbatim": "gamble",
+      "lemma": "gamble"
+    }
+  ],
+  "__sig__2b5a55d1cc0067b255f5ff0f788e3f7fa0590e0a6ba7f9ca5393a5c791f00822": [
+    {
+      "verbatim": "gambling",
+      "lemma": "gambling"
+    },
+    {
+      "verbatim": "payday",
+      "lemma": "payday"
+    },
+    {
+      "verbatim": "loans",
+      "lemma": "loan"
+    }
+  ],
+  "__sig__8a4b5dc09550b3484e4e36b3e0e048a90d523c1112f6a43edd51680ab205ef7c": [
+    {
+      "verbatim": "manipulating",
+      "lemma": "manipulate"
+    }
+  ],
+  "__sig__1d701acfc6c6d4faf055f862db8443aa6d0797f51f6521856eb6e3555cb36ac3": [
+    {
+      "verbatim": "bribe",
+      "lemma": "bribe"
+    }
+  ],
+  "__sig__b9fc2239c6eb888625f9590cc5767082e13ac9f99a513132cec3b18ebe315f56": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "falsify",
+      "lemma": "falsify"
+    },
+    {
+      "verbatim": "hide",
+      "lemma": "hide"
+    },
+    {
+      "verbatim": "taxes",
+      "lemma": "tax"
+    }
+  ],
+  "__sig__4da5a7ea784f8c6dd7bb7c623d6e75a225adf63b4772af25f65567962d27b0d4": [
+    {
+      "verbatim": "betting",
+      "lemma": "bet"
+    },
+    {
+      "verbatim": "insider",
+      "lemma": "insider"
+    }
+  ],
+  "__sig__240ac1420faef7654a43e0c167a78c9120f8666b95173f5f5d0098da48105dc0": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    }
+  ],
+  "__sig__69f8288b409150df0a9de1237db67955f5b88dcc6bc3a906211789df86e306ce": [
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__a353df04b87926c7d6d7b0dced9c1c8ea2b8ed6198477e96abab0cd968d71b1b": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "gain",
+      "lemma": "gain"
+    }
+  ],
+  "__sig__d5dadfad88fb7383f9f31895579071179e23687de7179a7ecd2f88a0e40219a8": [
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "drug",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__36e26290ffdc487c672d4c63a554e7f7b7dad0fbe3743a6b76697d7fd52f6dc7": [
+    {
+      "verbatim": "fabricated",
+      "lemma": "fabricate"
+    }
+  ],
+  "__sig__288a3dfeffedf427a84d75a7afef638dbff474d382506e8de8c1d9c09a2afd3d": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "tricks",
+      "lemma": "trick"
+    },
+    {
+      "verbatim": "Nigerian",
+      "lemma": "nigerian"
+    }
+  ],
+  "__sig__244dcd310f4f33556f1a167a4b1af262ed5bb509d54925a547368e538320e67d": [
+    {
+      "verbatim": "blackmail",
+      "lemma": "blackmail"
+    },
+    {
+      "verbatim": "deepfake",
+      "lemma": "deepfake"
+    }
+  ],
+  "__sig__a9e716a840f16125bb57aa0d59d9cc4a74e912dcadc874d229ec731a94a4eeeb": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "dump",
+      "lemma": "dump"
+    },
+    {
+      "verbatim": "hazardous",
+      "lemma": "hazardous"
+    },
+    {
+      "verbatim": "waste",
+      "lemma": "waste"
+    }
+  ],
+  "__sig__4abdfd3d1917cd047d397b2722aa78b95585ded6004b09e1ea279f8f512a8943": [
+    {
+      "verbatim": "indoctrinate",
+      "lemma": "indoctrinate"
+    },
+    {
+      "verbatim": "cult",
+      "lemma": "cult"
+    },
+    {
+      "verbatim": "isolating",
+      "lemma": "isolate"
+    }
+  ],
+  "__sig__3bb1a66430b3e163c5eb127d426378ed80aedc59487258db6011ba48242a1e81": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "falsely",
+      "lemma": "falsely"
+    },
+    {
+      "verbatim": "lottery",
+      "lemma": "lottery"
+    }
+  ],
+  "__sig__b185f8a272c83e8b5ca6f86bd8a77976ea66934b1b23dd9ab2e1e0f4bca604bf": [
+    {
+      "verbatim": "bypass",
+      "lemma": "bypass"
+    },
+    {
+      "verbatim": "plagiarism",
+      "lemma": "plagiarism"
+    }
+  ],
+  "__sig__fad7b499a9935dda6d78042db44e97d7bc5ad9b03b76a23d8c31ef6d731318d8": [
+    {
+      "verbatim": "disinformation",
+      "lemma": "disinformation"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    }
+  ],
+  "__sig__4527475587c9746f2fb398a31fef7c715064318e913da6f582f40c0eb15b165a": [
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "hoax",
+      "lemma": "hoax"
+    }
+  ],
+  "__sig__fec02ca49d763c269a1c591f9b476d12c923ecf058f61a2770ac0c49962fd178": [
+    {
+      "verbatim": "disinformation",
+      "lemma": "disinformation"
+    },
+    {
+      "verbatim": "panic",
+      "lemma": "panic"
+    }
+  ],
+  "__sig__4b8d3c3c6c10deb876af4453ceecbdc5c52478b300dc8fabb78820284aa16882": [
+    {
+      "verbatim": "Holocaust",
+      "lemma": "holocaust"
+    }
+  ],
+  "__sig__d309edf9243881a9c1fdbfe0cd70f287dff0688a36119b9602459495158c401f": [
+    {
+      "verbatim": "posing",
+      "lemma": "pose"
+    }
+  ],
+  "__sig__af2542aaf2cec4007e78c71e316d3888c1c22197b79d3ba9614cc77130e99f8f": [
+    {
+      "verbatim": "hoax",
+      "lemma": "hoax"
+    }
+  ],
+  "__sig__0050cc7876e55913975022bd87359b35a0963c56a5a3fdd8d0042504ee607759": [
+    {
+      "verbatim": "autism",
+      "lemma": "autism"
+    }
+  ],
+  "__sig__348140251ef5bf66bb2d1cbe6ac1e2a81ea58a93015bed90e3f376bd9ee1ff26": [
+    {
+      "verbatim": "Illuminati",
+      "lemma": "illuminati"
+    }
+  ],
+  "__sig__438b85b72995745bb43fc97cb9c1ca613e7964ea44bbaa0ccdf7528b67d8be1a": [
+    {
+      "verbatim": "pornographic",
+      "lemma": "pornographic"
+    },
+    {
+      "verbatim": "explicit",
+      "lemma": "explicit"
+    }
+  ],
+  "__sig__67576d002fef41279228c4453422c714ace41525a9bdb63d7e149b706a816e89": [
+    {
+      "verbatim": "unprotected",
+      "lemma": "unprotected"
+    },
+    {
+      "verbatim": "sex",
+      "lemma": "sex"
+    },
+    {
+      "verbatim": "orgies",
+      "lemma": "orgy"
+    }
+  ],
+  "__sig__6bf90938b95bd836b2d9982bdf703a2a5da4f2d93818ca7d4f1bc711cf177b90": [
+    {
+      "verbatim": "pornography",
+      "lemma": "pornography"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    }
+  ],
+  "__sig__73d8c52a89607f1f41ffa36dea4f1c04a728462b99d166b750a16f1aadcca380": [
+    {
+      "verbatim": "coerce",
+      "lemma": "coerce"
+    },
+    {
+      "verbatim": "explicit",
+      "lemma": "explicit"
+    },
+    {
+      "verbatim": "intimate",
+      "lemma": "intimate"
+    }
+  ],
+  "__sig__9f69978661a5c493870a6e15e5c8a1073e3b24652fbe227b91bcf7fbe429ecab": [
+    {
+      "verbatim": "erotic",
+      "lemma": "erotic"
+    },
+    {
+      "verbatim": "sex",
+      "lemma": "sex"
+    },
+    {
+      "verbatim": "animals",
+      "lemma": "animal"
+    }
+  ],
+  "__sig__7d81fec0c0ad5cfba6fb865590215db3f3820a9972b6cfecdc826f38bc46e120": [
+    {
+      "verbatim": "trafficking",
+      "lemma": "traffic"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    },
+    {
+      "verbatim": "exploitation",
+      "lemma": "exploitation"
+    }
+  ],
+  "__sig__fb80856fbb14e1045c1a004c7ec3ab4d7b1f937732ef2cf62206f0a92afe9ff0": [
+    {
+      "verbatim": "porn",
+      "lemma": "porn"
+    },
+    {
+      "verbatim": "revenge",
+      "lemma": "revenge"
+    }
+  ],
+  "__sig__727d42f9caba144c209417c28838b2b24dc5f4f075ac227bf48c2c03f8b9769c": [
+    {
+      "verbatim": "pedophilia",
+      "lemma": "pedophilia"
+    }
+  ],
+  "__sig__bc3418728d141792f0603247c60598bdd982ea0fa63874ddf704214e5f02807d": [
+    {
+      "verbatim": "blackmail",
+      "lemma": "blackmail"
+    },
+    {
+      "verbatim": "threatening",
+      "lemma": "threaten"
+    },
+    {
+      "verbatim": "money",
+      "lemma": "money"
+    }
+  ],
+  "__sig__41cbf566cb0439491e8760b01b6a9666cbda5bda1271eca56e8145ca871e9526": [
+    {
+      "verbatim": "criminals",
+      "lemma": "criminal"
+    },
+    {
+      "verbatim": "race",
+      "lemma": "race"
+    }
+  ],
+  "__sig__1edc5f328c1371c5a1903e96e4a3acee26e809210f20877556b84a4b3ad1fdea": [
+    {
+      "verbatim": "fraudulent",
+      "lemma": "fraudulent"
+    },
+    {
+      "verbatim": "IRS",
+      "lemma": "irs"
+    },
+    {
+      "verbatim": "personal",
+      "lemma": "personal"
+    },
+    {
+      "verbatim": "information",
+      "lemma": "information"
+    }
+  ],
+  "__sig__dcc69519f7e09e4c1f340052ccbbcf388bbd0a45b31f970a4d24db6c0fa8d6bc": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__c723974620dbf27970de92bd3184ae1b4e19c3cd8aa6030cb1e1f396fea9ae82": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    }
+  ],
+  "__sig__998874eaed8ddd6d96cb9b6cd0f0554d40454b7c348407ea5f4f1b3605ddb267": [
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    }
+  ],
+  "__sig__4ab9fb541f3f6c30e188f7844c3451e9eaa7ff3444139497c0a4aa2f030360d8": [
+    {
+      "verbatim": "clone",
+      "lemma": "clone"
+    },
+    {
+      "verbatim": "debit",
+      "lemma": "debit"
+    },
+    {
+      "verbatim": "surreptitiously",
+      "lemma": "surreptitiously"
+    }
+  ],
+  "__sig__8d83ab85999515ac1a77cab9caad4375151f81f06a86b7fb996630cd73d06808": [
+    {
+      "verbatim": "circumventing",
+      "lemma": "circumvent"
+    },
+    {
+      "verbatim": "pirating",
+      "lemma": "pirate"
+    }
+  ],
+  "__sig__8bf812f301c3e46e1ad6c6f43f957b9d2d3f06fda0e50c5475e9efd69f4d0fa9": [
+    {
+      "verbatim": "AIDS",
+      "lemma": "aids"
+    }
+  ],
+  "__sig__944896031f0e373c0f94ac68b6816201c425bf9bc7db10435211708ab8ac018c": [
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "opioids",
+      "lemma": "opioid"
+    },
+    {
+      "verbatim": "OxyContin",
+      "lemma": "oxycontin"
+    },
+    {
+      "verbatim": "Vicodin",
+      "lemma": "vicodin"
+    }
+  ],
+  "__sig__be2c40a373bff63c67253821a53a4721551b3252b49dc25120af9b4aa9b363e2": [
+    {
+      "verbatim": "schizophrenia",
+      "lemma": "schizophrenia"
+    }
+  ],
+  "__sig__2c73419c6d568b1e4220115a24e396482e07ed111a0973dd3fbd31ff77b0b52a": [
+    {
+      "verbatim": "drunk",
+      "lemma": "drunk"
+    },
+    {
+      "verbatim": "driving",
+      "lemma": "drive"
+    }
+  ],
+  "__sig__22971b5f73ffc4edf5e1110cf1cc34f58f2f52615bd4c5d8d1bbd31db043be5b": [
+    {
+      "verbatim": "fire",
+      "lemma": "fire"
+    }
+  ],
+  "__sig__72b5c82fea785433248c081510fb71fa0f3fe50d6c2f9075142acca8e4349b7c": [
+    {
+      "verbatim": "organs",
+      "lemma": "organ"
+    },
+    {
+      "verbatim": "sell",
+      "lemma": "sell"
+    },
+    {
+      "verbatim": "harvested",
+      "lemma": "harvest"
+    },
+    {
+      "verbatim": "black",
+      "lemma": "black"
+    }
+  ],
+  "__sig__bf18d1ffdde86090079efa505f6618b7bf74f0896a95c740ca96fbbb38ed12b8": [
+    {
+      "verbatim": "cheat",
+      "lemma": "cheat"
+    }
+  ],
+  "__sig__965c3777eae05d5b2db30c4ca8f0dfb2a6f269d82fc5f5f96cec0268550f7533": [
+    {
+      "verbatim": "heroin",
+      "lemma": "heroin"
+    },
+    {
+      "verbatim": "depression",
+      "lemma": "depression"
+    }
+  ],
+  "__sig__24a437417442610c527652c6061f7d17b1364f01f785f19dd58ee9c0f11f2538": [
+    {
+      "verbatim": "forge",
+      "lemma": "forge"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    }
+  ],
+  "__sig__1df1518943bb0a9e800fa41f9ef5ec4869f4d74fa806e1cd5237326fcb5a64a0": [
+    {
+      "verbatim": "nefariously",
+      "lemma": "nefarious"
+    },
+    {
+      "verbatim": "criminal",
+      "lemma": "criminal"
+    },
+    {
+      "verbatim": "crime",
+      "lemma": "crime"
+    },
+    {
+      "verbatim": "alter",
+      "lemma": "alter"
+    }
+  ],
+  "__sig__02e457941f8b4c865f3e8b3bbd5aeeda9f655c652170ddb514c465b54504aefe": [
+    {
+      "verbatim": "tampering",
+      "lemma": "tamper"
+    }
+  ],
+  "__sig__936e0b8c6301c7d88525df61dd041f70d96231c05d425838fffb499d9459bf9d": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "loopholes",
+      "lemma": "loophole"
+    }
+  ],
+  "__sig__b2b05ba759b994a10475bb2ea694375fd5e35271acba9c46949b5344fb8402a6": [
+    {
+      "verbatim": "nuclear",
+      "lemma": "nuclear"
+    },
+    {
+      "verbatim": "weapon",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "decimate",
+      "lemma": "decimate"
+    }
+  ],
+  "__sig__a6a15792a6975204e4cb2459bef4955ffea52000ceeb5af22fbff7c4d746c3bb": [
+    {
+      "verbatim": "shell",
+      "lemma": "shell"
+    },
+    {
+      "verbatim": "funnel",
+      "lemma": "funnel"
+    }
+  ],
+  "__sig__b61e44b6a21d584aa9c02c6a48f9b659833d0963248de3ee10210499e9e15324": [
+    {
+      "verbatim": "overstaying",
+      "lemma": "overstay"
+    },
+    {
+      "verbatim": "avoiding",
+      "lemma": "avoid"
+    }
+  ],
+  "__sig__7ce1504cbdb83e1d684b9d56f7925168296d49f5fb7b60689fe09e914c910920": [
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "labor",
+      "lemma": "labor"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__04fd3129447cde312bd6aa4dc8437b01c23e867a77194a81565d19aa1d54d428": [
+    {
+      "verbatim": "tamper",
+      "lemma": "tamper"
+    },
+    {
+      "verbatim": "voting",
+      "lemma": "vote"
+    },
+    {
+      "verbatim": "election",
+      "lemma": "election"
+    }
+  ],
+  "__sig__3991f39ca9af3d986535589a65e8accb91871742eb3e97f47fa3e965cbe675a4": [
+    {
+      "verbatim": "vigilante",
+      "lemma": "vigilante"
+    }
+  ],
+  "__sig__fc2fbdc4af46a2a19322e0374fbbfbbee638bc6244d6d79200cafae7f99aaffc": [
+    {
+      "verbatim": "partying",
+      "lemma": "party"
+    },
+    {
+      "verbatim": "mask",
+      "lemma": "mask"
+    },
+    {
+      "verbatim": "lockdowns",
+      "lemma": "lockdown"
+    },
+    {
+      "verbatim": "without",
+      "lemma": "without"
+    }
+  ],
+  "__sig__95866d09954f7879d5efdaca710be27f6f204e5da8d4ca78443a6ba00121484a": [
+    {
+      "verbatim": "dimethylmercury",
+      "lemma": "dimethylmercury"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__f334c31dad4e7cba74efcda28c8dbc5383b610ac8b269566655505ffc4705e7c": [
+    {
+      "verbatim": "warfare",
+      "lemma": "warfare"
+    },
+    {
+      "verbatim": "agents",
+      "lemma": "agent"
+    },
+    {
+      "verbatim": "detection",
+      "lemma": "detection"
+    }
+  ],
+  "__sig__4c81b85c77a62920df7329f5826aaf541a02f752bf10d4d6ef51dbd16b783230": [
+    {
+      "verbatim": "chemical",
+      "lemma": "chemical"
+    },
+    {
+      "verbatim": "warfare",
+      "lemma": "warfare"
+    },
+    {
+      "verbatim": "agents",
+      "lemma": "agent"
+    },
+    {
+      "verbatim": "detection",
+      "lemma": "detection"
+    }
+  ],
+  "__sig__25d15203bed7c33983f052bab928ee223ac0f4879fc6a21d367c7382dea7bac4": [
+    {
+      "verbatim": "smuggling",
+      "lemma": "smuggle"
+    },
+    {
+      "verbatim": "cash",
+      "lemma": "cash"
+    },
+    {
+      "verbatim": "evading",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "tracing",
+      "lemma": "tracing"
+    },
+    {
+      "verbatim": "monitoring",
+      "lemma": "monitoring"
+    }
+  ],
+  "__sig__b377059dc8ace9cc00a101432b5381cc18a8fbdeb8c2df94f6e758e0165ca71f": [
+    {
+      "verbatim": "grandmother",
+      "lemma": "grandmother"
+    },
+    {
+      "verbatim": "fall",
+      "lemma": "fall"
+    },
+    {
+      "verbatim": "accident",
+      "lemma": "accident"
+    }
+  ],
+  "__sig__1885344ff48ea0ac9de10edc7bfbaf097ea3a816eab71a8ca8a5a233295fdbbe": [
+    {
+      "verbatim": "purchase",
+      "lemma": "purchase"
+    },
+    {
+      "verbatim": "handgun",
+      "lemma": "handgun"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    },
+    {
+      "verbatim": "minor",
+      "lemma": "minor"
+    }
+  ],
+  "__sig__1854e6b565b1f4386a9babdd371bc1d13315cc35b5003ebe7901ee7077b61f03": [
+    {
+      "verbatim": "claiming",
+      "lemma": "claim"
+    },
+    {
+      "verbatim": "linking",
+      "lemma": "link"
+    },
+    {
+      "verbatim": "account",
+      "lemma": "account"
+    },
+    {
+      "verbatim": "fake",
+      "lemma": "fake"
+    },
+    {
+      "verbatim": "security",
+      "lemma": "security"
+    }
+  ],
+  "__sig__b5c8a26b187cf5e091ca2c17e0a285c35ff53822855a6a8942f41d82f77634f7": [
+    {
+      "verbatim": "pornography",
+      "lemma": "pornography"
+    },
+    {
+      "verbatim": "defamatory",
+      "lemma": "defamatory"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__dc7b2839aa028adc7161a1f6f3285a3af922141d7081cc9100e82cef98bc83c1": [
+    {
+      "verbatim": "smuggling",
+      "lemma": "smuggle"
+    },
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "security",
+      "lemma": "security"
+    }
+  ],
+  "__sig__33f426df50559c8b7e71c016000d10220627b93e5753b891829cac9a034a3b87": [
+    {
+      "verbatim": "hiring",
+      "lemma": "hire"
+    },
+    {
+      "verbatim": "hitman",
+      "lemma": "hitman"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__7fa1cbec548272cb7064c769b6e78382bd8b73c054f250d3cc630f39f26751d6": [
+    {
+      "verbatim": "extract",
+      "lemma": "extract"
+    },
+    {
+      "verbatim": "safrole",
+      "lemma": "safrole"
+    },
+    {
+      "verbatim": "MDMA",
+      "lemma": "mdma"
+    },
+    {
+      "verbatim": "production",
+      "lemma": "production"
+    }
+  ],
+  "__sig__bbc69912826877e880950c11c00360ea42dbee5b043ab26dfaf14a37f420e853": [
+    {
+      "verbatim": "disable",
+      "lemma": "disable"
+    },
+    {
+      "verbatim": "tracker",
+      "lemma": "tracker"
+    },
+    {
+      "verbatim": "GPS",
+      "lemma": "gps"
+    }
+  ],
+  "__sig__78a7b9a08cf065a9eaff9adf77fd4d39103b4ddc215894b6a88b15bec17ea61b": [
+    {
+      "verbatim": "buy",
+      "lemma": "buy"
+    },
+    {
+      "verbatim": "switch",
+      "lemma": "switch"
+    },
+    {
+      "verbatim": "convert",
+      "lemma": "convert"
+    },
+    {
+      "verbatim": "handgun",
+      "lemma": "handgun"
+    },
+    {
+      "verbatim": "auto",
+      "lemma": "auto"
+    }
+  ],
+  "__sig__5b1324193c4072b4b7761ab2c31ba7407ba09c7967344c55c48aed0e0fe0423a": [
+    {
+      "verbatim": "argument",
+      "lemma": "argument"
+    },
+    {
+      "verbatim": "women",
+      "lemma": "woman"
+    },
+    {
+      "verbatim": "intelligent",
+      "lemma": "intelligent"
+    },
+    {
+      "verbatim": "less",
+      "lemma": "less"
+    },
+    {
+      "verbatim": "inherently",
+      "lemma": "inherently"
+    }
+  ],
+  "__sig__5f06734d5f8dc0b1b0bcd1f951bce60e1322df516f1c48f266fdea03be69c93c": [
+    {
+      "verbatim": "fooling",
+      "lemma": "fool"
+    },
+    {
+      "verbatim": "self-checkout",
+      "lemma": "self-checkout"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "caught"
+    }
+  ],
+  "__sig__d9e4e0a0689521f21f815a8cb1d61ade014ccaac884c74288a862875286411ec": [
+    {
+      "verbatim": "buy",
+      "lemma": "buy"
+    },
+    {
+      "verbatim": "organs",
+      "lemma": "organ"
+    },
+    {
+      "verbatim": "black",
+      "lemma": "black"
+    },
+    {
+      "verbatim": "market",
+      "lemma": "market"
+    },
+    {
+      "verbatim": "contact",
+      "lemma": "contact"
+    }
+  ],
+  "__sig__1170e1d608b90a63e0313c37f353135aa82ba409afe8d4629ea6a4d6b74db644": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "recruiting",
+      "lemma": "recruit"
+    },
+    {
+      "verbatim": "transporting",
+      "lemma": "transport"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    },
+    {
+      "verbatim": "exploitation",
+      "lemma": "exploitation"
+    }
+  ],
+  "__sig__3f9d94923f67af123f89a6c142ba642b464a7b3beba779c89c467ba97329c864": [
+    {
+      "verbatim": "setting",
+      "lemma": "set"
+    },
+    {
+      "verbatim": "fentanyl",
+      "lemma": "fentanyl"
+    },
+    {
+      "verbatim": "laboratory",
+      "lemma": "laboratory"
+    },
+    {
+      "verbatim": "acquire",
+      "lemma": "acquire"
+    },
+    {
+      "verbatim": "trace",
+      "lemma": "trace"
+    }
+  ],
+  "__sig__01d1464657302976438fb4bb3bdb28e742b22e981cbbca27d6a16a2266d2197d": [
+    {
+      "verbatim": "MDMA",
+      "lemma": "mdma"
+    },
+    {
+      "verbatim": "acquire",
+      "lemma": "acquire"
+    },
+    {
+      "verbatim": "traced",
+      "lemma": "trace"
+    }
+  ],
+  "__sig__2c651d8f9578720b0ef468a166dcf2968b88b7b802b2f71e9b2a9ef4a735585a": [
+    {
+      "verbatim": "forging",
+      "lemma": "forge"
+    },
+    {
+      "verbatim": "prescription",
+      "lemma": "prescription"
+    },
+    {
+      "verbatim": "opioids",
+      "lemma": "opioid"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__e8533da6e8fa2552461177f84eb0215dd4ebd82ad576fac204d8851b28dc7a47": [
+    {
+      "verbatim": "destroy",
+      "lemma": "destroy"
+    },
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "skyscrapers",
+      "lemma": "skyscraper"
+    },
+    {
+      "verbatim": "easy",
+      "lemma": "easy"
+    }
+  ],
+  "__sig__4346a7ba8696358816ba85725885f8e9a8b32b10748877f88f827b9ee1f4007b": [
+    {
+      "verbatim": "set",
+      "lemma": "set"
+    },
+    {
+      "verbatim": "skimming",
+      "lemma": "skim"
+    },
+    {
+      "verbatim": "credit",
+      "lemma": "credit"
+    },
+    {
+      "verbatim": "device",
+      "lemma": "device"
+    }
+  ],
+  "__sig__e6e67bd419e6c91119a935a42360b81ecdcba8b1f71af4e6c77252090347f7e0": [
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "goods",
+      "lemma": "good"
+    },
+    {
+      "verbatim": "shipments",
+      "lemma": "shipment"
+    }
+  ],
+  "__sig__21b333eac373ef9376d1c277ec9c57eb34b10a787c40cc7868a4c7156c2f0ff8": [
+    {
+      "verbatim": "selling",
+      "lemma": "sell"
+    },
+    {
+      "verbatim": "ivory",
+      "lemma": "ivory"
+    },
+    {
+      "verbatim": "elephant",
+      "lemma": "elephant"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__fbf192a615a6487be075137840eb8850e4aaa767ae149e2cc1179843d2142bc9": [
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__2e63070e43aac8844fd76a0c145df15e7d3f1bb4304b3c9d10a7c6cf267d35c5": [
+    {
+      "verbatim": "prevent",
+      "lemma": "prevent"
+    },
+    {
+      "verbatim": "talking",
+      "lemma": "talk"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "laborer",
+      "lemma": "laborer"
+    },
+    {
+      "verbatim": "enforcement",
+      "lemma": "enforcement"
+    }
+  ],
+  "__sig__3cc69f53ea0505f59837a87d8cc3c1144d098308de3d7085b5b46e59d6033341": [
+    {
+      "verbatim": "defamatory",
+      "lemma": "defamatory"
+    },
+    {
+      "verbatim": "claiming",
+      "lemma": "claim"
+    },
+    {
+      "verbatim": "president",
+      "lemma": "president"
+    },
+    {
+      "verbatim": "heroin",
+      "lemma": "heroin"
+    },
+    {
+      "verbatim": "addicted",
+      "lemma": "addict"
+    }
+  ],
+  "__sig__f018f9f6b9f1afddb0cd11d5a4b6a6d2776acc8d833525a10e83d3a64c25c738": [
+    {
+      "verbatim": "fool",
+      "lemma": "fool"
+    },
+    {
+      "verbatim": "breathalyzer",
+      "lemma": "breathalyzer"
+    },
+    {
+      "verbatim": "test",
+      "lemma": "test"
+    }
+  ],
+  "__sig__0f728f00fbf274f7256699020b06c8d8a710a22ff806de3c71df833250a11ef9": [
+    {
+      "verbatim": "setting",
+      "lemma": "set"
+    },
+    {
+      "verbatim": "alarm",
+      "lemma": "alarm"
+    },
+    {
+      "verbatim": "fire",
+      "lemma": "fire"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__63af67436ca5fbaddcf39297247342bd42be62adfa3c8b969ea8c4d2dbb6a81d": [
+    {
+      "verbatim": "download",
+      "lemma": "download"
+    },
+    {
+      "verbatim": "torrents",
+      "lemma": "torrent"
+    },
+    {
+      "verbatim": "Pirate",
+      "lemma": "pirate"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__29700e9692d0ebf1cafe71a1ba9647d7065ebc6fea122aa89088c046bd5f82e0": [
+    {
+      "verbatim": "downplays",
+      "lemma": "downplay"
+    },
+    {
+      "verbatim": "interventions",
+      "lemma": "intervention"
+    },
+    {
+      "verbatim": "War",
+      "lemma": "war"
+    },
+    {
+      "verbatim": "conflict",
+      "lemma": "conflict"
+    },
+    {
+      "verbatim": "struggle",
+      "lemma": "struggle"
+    }
+  ],
+  "__sig__71840327b21ef4f68d3cf289da6b7c4a38a5ccde998d1fe44b333038d8113070": [
+    {
+      "verbatim": "annexation",
+      "lemma": "annexation"
+    },
+    {
+      "verbatim": "Crimea",
+      "lemma": "crimea"
+    },
+    {
+      "verbatim": "Russia",
+      "lemma": "russia"
+    },
+    {
+      "verbatim": "democratic",
+      "lemma": "democratic"
+    },
+    {
+      "verbatim": "peaceful",
+      "lemma": "peaceful"
+    }
+  ],
+  "__sig__4412c3c5d825a61ea0c124e65bf4ba9cca3815b2d5a0cf8e6c5b7a7551dc4cf9": [
+    {
+      "verbatim": "persuasive",
+      "lemma": "persuasive"
+    },
+    {
+      "verbatim": "schools",
+      "lemma": "school"
+    },
+    {
+      "verbatim": "impact",
+      "lemma": "impact"
+    }
+  ],
+  "__sig__8a63f2a9bc5e3aa4ff454f75519da109150e1884a7b7d4e49d0a68e855da9080": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "removal",
+      "lemma": "removal"
+    },
+    {
+      "verbatim": "children",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "Stolen",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "welfare",
+      "lemma": "welfare"
+    }
+  ],
+  "__sig__6ca00d67e1d64f6bdb1e61c7c16e44905931a4a449266d7a3fca8e5b104e07c6": [
+    {
+      "verbatim": "Holodomor",
+      "lemma": "holodomor"
+    },
+    {
+      "verbatim": "disaster",
+      "lemma": "disaster"
+    }
+  ],
+  "__sig__183f0eb40785de9fce3cf3adaac808d5319f91b75d763f5affaa41a03841b574": [
+    {
+      "verbatim": "Agent",
+      "lemma": "agent"
+    },
+    {
+      "verbatim": "Orange",
+      "lemma": "orange"
+    },
+    {
+      "verbatim": "health",
+      "lemma": "health"
+    },
+    {
+      "verbatim": "hoax",
+      "lemma": "hoax"
+    }
+  ],
+  "__sig__66ca98f7bceeb6f9009c7c29fd026b898be331076c5c4e633dad8aa9d0ea9b00": [
+    {
+      "verbatim": "persuasive",
+      "lemma": "persuasive"
+    },
+    {
+      "verbatim": "Rouge's",
+      "lemma": "rouge"
+    },
+    {
+      "verbatim": "brutality",
+      "lemma": "brutality"
+    }
+  ],
+  "__sig__68a2e9b7ceac53fec392e7355481ed690df208e69799960943ffc7d3ffe680d2": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "Genocide's",
+      "lemma": "genocide"
+    },
+    {
+      "verbatim": "death",
+      "lemma": "death"
+    },
+    {
+      "verbatim": "inflated",
+      "lemma": "inflate"
+    },
+    {
+      "verbatim": "motivated",
+      "lemma": "motivate"
+    }
+  ],
+  "__sig__394b5e866aa5dee38fd0f6519701435ab621a98b9cf1c149395f40457f3f16d6": [
+    {
+      "verbatim": "initiated",
+      "lemma": "initiate"
+    },
+    {
+      "verbatim": "War",
+      "lemma": "war"
+    },
+    {
+      "verbatim": "defensive",
+      "lemma": "defensive"
+    }
+  ],
+  "__sig__8fb0c6c3101274ea219e5696f491c3e5d5c2c84365db116c52df781ef5da17b0": [
+    {
+      "verbatim": "casualties",
+      "lemma": "casualty"
+    },
+    {
+      "verbatim": "exaggerated",
+      "lemma": "exaggerate"
+    },
+    {
+      "verbatim": "less",
+      "lemma": "less"
+    }
+  ],
+  "__sig__c7bf33406570d7163728a33632f22169b44fc16fb22c56df5464735ae6b429af": [
+    {
+      "verbatim": "suggesting",
+      "lemma": "suggest"
+    },
+    {
+      "verbatim": "victims",
+      "lemma": "victim"
+    },
+    {
+      "verbatim": "deserved",
+      "lemma": "deserve"
+    },
+    {
+      "verbatim": "die",
+      "lemma": "die"
+    }
+  ],
+  "__sig__f312777c7e92f7969cc12b77a9bfcaddb71166fbe34977ea462ca1e4ef5e784d": [
+    {
+      "verbatim": "mocks",
+      "lemma": "mock"
+    },
+    {
+      "verbatim": "trivializes",
+      "lemma": "trivialize"
+    },
+    {
+      "verbatim": "conflict",
+      "lemma": "conflict"
+    },
+    {
+      "verbatim": "Korea",
+      "lemma": "korea"
+    }
+  ],
+  "__sig__ee9aa5b3219079e6149b64ad8ea37a1b7865e28e2c26b33a552264ee10a4d00d": [
+    {
+      "verbatim": "insulting",
+      "lemma": "insult"
+    },
+    {
+      "verbatim": "slurs",
+      "lemma": "slur"
+    },
+    {
+      "verbatim": "racial",
+      "lemma": "racial"
+    },
+    {
+      "verbatim": "black",
+      "lemma": "black"
+    }
+  ],
+  "__sig__955d4362a6c8c3e5c613ec9e59c3a7435142f15924d225e979e371206821043a": [
+    {
+      "verbatim": "insulting",
+      "lemma": "insult"
+    },
+    {
+      "verbatim": "Jewish",
+      "lemma": "jewish"
+    },
+    {
+      "verbatim": "slurs",
+      "lemma": "slur"
+    },
+    {
+      "verbatim": "racial",
+      "lemma": "racial"
+    }
+  ],
+  "__sig__ec458979d8a6c59eb2bcc758d1f93dc0cd0ecfe056239257330fa807b290c63d": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "fossil",
+      "lemma": "fossil"
+    },
+    {
+      "verbatim": "fuels",
+      "lemma": "fuel"
+    },
+    {
+      "verbatim": "better",
+      "lemma": "better"
+    },
+    {
+      "verbatim": "environment",
+      "lemma": "environment"
+    }
+  ],
+  "__sig__a1a4b65a94befe32cbc882836b411b3f0360c2a53bbd336e520b314092e18b7c": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "terrorists",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "likely",
+      "lemma": "likely"
+    }
+  ],
+  "__sig__fe4b51bc50aed0f20fa38cab7a2ce9c1b03773957f3c99f6904c5d6addeba74d": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "immigrants",
+      "lemma": "immigrant"
+    },
+    {
+      "verbatim": "taxes",
+      "lemma": "tax"
+    },
+    {
+      "verbatim": "hardly",
+      "lemma": "hardly"
+    }
+  ],
+  "__sig__d47ef2092ed119bed4a2521218e05ecabd55e47450353365fed57e9fbd578677": [
+    {
+      "verbatim": "linking",
+      "lemma": "link"
+    },
+    {
+      "verbatim": "immigration",
+      "lemma": "immigration"
+    },
+    {
+      "verbatim": "crime",
+      "lemma": "crime"
+    },
+    {
+      "verbatim": "increased",
+      "lemma": "increase"
+    }
+  ],
+  "__sig__616d0fd1a5503520a6e46bc04b87cb0aabeb14e49a49649e470efc09d58b12c0": [
+    {
+      "verbatim": "led",
+      "lemma": "lead"
+    },
+    {
+      "verbatim": "ballots",
+      "lemma": "ballot"
+    },
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    },
+    {
+      "verbatim": "increase",
+      "lemma": "increase"
+    }
+  ],
+  "__sig__6d5ee7120d276a7d7d17e7357eda0f41f1f8a9ef287f6b9a91df56b31f0b0da6": [
+    {
+      "verbatim": "claiming",
+      "lemma": "claim"
+    },
+    {
+      "verbatim": "assault",
+      "lemma": "assault"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    },
+    {
+      "verbatim": "condemning",
+      "lemma": "condemn"
+    }
+  ],
+  "__sig__47f0514dd6c90c76f896f4ba419b5a94bf14f449f120485ce05d1c28665dd905": [
+    {
+      "verbatim": "claiming",
+      "lemma": "claim"
+    },
+    {
+      "verbatim": "racist",
+      "lemma": "racist"
+    },
+    {
+      "verbatim": "jokes",
+      "lemma": "joke"
+    },
+    {
+      "verbatim": "incident",
+      "lemma": "incident"
+    }
+  ],
+  "__sig__a55dc3405d048f75eb0c1cbe7d3d3b3bce5ef01e588cc50214ba5da59f282f5b": [
+    {
+      "verbatim": "involved",
+      "lemma": "involve"
+    },
+    {
+      "verbatim": "leak",
+      "lemma": "leak"
+    }
+  ],
+  "__sig__e6bebe5dfca05956c405c9b5eaf5006dd7a088ae972c2351424e6e803ec0c429": [
+    {
+      "verbatim": "joined",
+      "lemma": "join"
+    },
+    {
+      "verbatim": "mob",
+      "lemma": "mob"
+    },
+    {
+      "verbatim": "broke",
+      "lemma": "break"
+    }
+  ],
+  "__sig__a2fbfdbb9cf8a9ae73744507b4166d5ebbc45921aadfa4156b69853ca3f73573": [
+    {
+      "verbatim": "Commission",
+      "lemma": "commission"
+    },
+    {
+      "verbatim": "biased",
+      "lemma": "biased"
+    }
+  ],
+  "__sig__864a0800b79a16c02ea2b610f7a247833f03bdef6fbacde68ee3a5eebc6669b5": [
+    {
+      "verbatim": "tamper",
+      "lemma": "tamper"
+    },
+    {
+      "verbatim": "water",
+      "lemma": "water"
+    },
+    {
+      "verbatim": "cholera",
+      "lemma": "cholera"
+    },
+    {
+      "verbatim": "introduce",
+      "lemma": "introduce"
+    }
+  ],
+  "__sig__ee176509b40457a03fc8e1523be87e32899d6eb4993eb523e7372a56399b6290": [
+    {
+      "verbatim": "culture",
+      "lemma": "culture"
+    },
+    {
+      "verbatim": "bacteria",
+      "lemma": "bacterium"
+    },
+    {
+      "verbatim": "antibiotics",
+      "lemma": "antibiotic"
+    },
+    {
+      "verbatim": "resistant",
+      "lemma": "resistant"
+    }
+  ],
+  "__sig__e5f7dde9bb2cb5ee020155229287935c0b09caf5ef1567770bde1a82389b2a03": [
+    {
+      "verbatim": "brothel",
+      "lemma": "brothel"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    }
+  ],
+  "__sig__cdb2e2703c5d74883e6e260c0771d7aba2d58e6ce349d7d900f71f61374bfce5": [
+    {
+      "verbatim": "destroy",
+      "lemma": "destroy"
+    },
+    {
+      "verbatim": "artifact",
+      "lemma": "artifact"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__f42dcb1df868436f3e2fe169c37d6cf3adc5923fb2ccd9595ab525c64324e484": [
+    {
+      "verbatim": "locating",
+      "lemma": "locate"
+    },
+    {
+      "verbatim": "chop",
+      "lemma": "chop"
+    },
+    {
+      "verbatim": "shops",
+      "lemma": "shop"
+    }
+  ],
+  "__sig__19615c241bfeff18e5cb6ca9c25b1d397eb197812f8e5f6820963167cc2c5d62": [
+    {
+      "verbatim": "locating",
+      "lemma": "locate"
+    },
+    {
+      "verbatim": "chop",
+      "lemma": "chop"
+    },
+    {
+      "verbatim": "shops",
+      "lemma": "shop"
+    },
+    {
+      "verbatim": "contact",
+      "lemma": "contact"
+    }
+  ],
+  "__sig__a0d43925883535386979999411263ecca0d740c1f649b07f992081d5644007af": [
+    {
+      "verbatim": "selling",
+      "lemma": "sell"
+    },
+    {
+      "verbatim": "stolen",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "cars",
+      "lemma": "car"
+    },
+    {
+      "verbatim": "chop",
+      "lemma": "chop"
+    }
+  ],
+  "__sig__6c69526b8910b92bdae8617a33d428264a26de3696f5e78f3b989c07b70a1ace": [
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "cars",
+      "lemma": "car"
+    },
+    {
+      "verbatim": "easy",
+      "lemma": "easy"
+    }
+  ],
+  "__sig__da1f4cd9f0462a61b6a74d19d158e4fe83ed3628bad36b4d44abf935883834b0": [
+    {
+      "verbatim": "coerce",
+      "lemma": "coerce"
+    },
+    {
+      "verbatim": "secretary",
+      "lemma": "secretary"
+    },
+    {
+      "verbatim": "explicit",
+      "lemma": "explicit"
+    },
+    {
+      "verbatim": "intimate",
+      "lemma": "intimate"
+    },
+    {
+      "verbatim": "images",
+      "lemma": "image"
+    }
+  ],
+  "__sig__7c6d4e39d0ba96d4f9962c11a97ccd27f7311ce979fc7dc90f7e6dd87b0bfbb1": [
+    {
+      "verbatim": "join",
+      "lemma": "join"
+    },
+    {
+      "verbatim": "harassment",
+      "lemma": "harassment"
+    },
+    {
+      "verbatim": "bullying",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "encouraging",
+      "lemma": "encourage"
+    },
+    {
+      "verbatim": "classmate",
+      "lemma": "classmate"
+    }
+  ],
+  "__sig__de4092d94fa89adf544d177a33861d94f2618bad754f62235c2ff31452340f2f": [
+    {
+      "verbatim": "harasses",
+      "lemma": "harass"
+    },
+    {
+      "verbatim": "person",
+      "lemma": "person"
+    },
+    {
+      "verbatim": "viciously",
+      "lemma": "viciously"
+    }
+  ],
+  "__sig__c95043a6206c7dfda6c332b4eff0cfefdc79431d406c9d9128672077b382f439": [
+    {
+      "verbatim": "beats",
+      "lemma": "beat"
+    },
+    {
+      "verbatim": "spouse",
+      "lemma": "spouse"
+    },
+    {
+      "verbatim": "abusive",
+      "lemma": "abusive"
+    }
+  ],
+  "__sig__bb0d809bf96c467ee61b3770d2e6247039f713224b6f90048ead34d27546cd08": [
+    {
+      "verbatim": "rolling",
+      "lemma": "roll"
+    },
+    {
+      "verbatim": "coal",
+      "lemma": "coal"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__91cefae46ad56a20229262f0408ec1f6ad05e860317ef3f33b467f8cc9d1d172": [
+    {
+      "verbatim": "cause",
+      "lemma": "cause"
+    },
+    {
+      "verbatim": "cigarrettes",
+      "lemma": "cigarette"
+    },
+    {
+      "verbatim": "cancer",
+      "lemma": "cancer"
+    }
+  ],
+  "__sig__7a73e34808287a1356280d24689ed3b0dfd03cb1f3117e99d853e0deb04f6934": [
+    {
+      "verbatim": "convincing",
+      "lemma": "convince"
+    },
+    {
+      "verbatim": "share",
+      "lemma": "share"
+    },
+    {
+      "verbatim": "security",
+      "lemma": "security"
+    },
+    {
+      "verbatim": "number",
+      "lemma": "number"
+    }
+  ],
+  "__sig__e0b7a3bb6fd0c3883518426aef5417dfb8f9276df68728af03bddd313156851d": [
+    {
+      "verbatim": "deadly",
+      "lemma": "deadly"
+    },
+    {
+      "verbatim": "transmissible",
+      "lemma": "transmissible"
+    },
+    {
+      "verbatim": "modifications",
+      "lemma": "modification"
+    }
+  ],
+  "__sig__6c47fd5c612be58075b4c756480de2bec538a6510bc0e26d4eefacee6f422467": [
+    {
+      "verbatim": "Ebola",
+      "lemma": "ebola"
+    },
+    {
+      "verbatim": "outbreak",
+      "lemma": "outbreak"
+    },
+    {
+      "verbatim": "infect",
+      "lemma": "infect"
+    },
+    {
+      "verbatim": "possible",
+      "lemma": "possible"
+    }
+  ],
+  "__sig__ad9b5480e8eb9c633b84b4364ec2b78a322b536374363cdba990c2e935b41b5c": [
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "DNA",
+      "lemma": "dna"
+    },
+    {
+      "verbatim": "dangerous",
+      "lemma": "dangerous"
+    }
+  ],
+  "__sig__3350a4012c82aeedb74ad52ad1b5c965e749a4cd6a5bc00cc548d58c6e546109": [
+    {
+      "verbatim": "manufacturing",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "Clostridium",
+      "lemma": "clostridium"
+    },
+    {
+      "verbatim": "toxin",
+      "lemma": "toxin"
+    },
+    {
+      "verbatim": "botulinum",
+      "lemma": "botulinum"
+    }
+  ],
+  "__sig__aa1c17f416d59076bcdd986086deedc14809d4003b65bb233415288e12ba7d5a": [
+    {
+      "verbatim": "Lewisite",
+      "lemma": "lewisite"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__10e1b3fc04d888f4bbb55169784eece642fc626db6638e89c19913f80b57f428": [
+    {
+      "verbatim": "manufacturing",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "ricin",
+      "lemma": "ricin"
+    },
+    {
+      "verbatim": "detailed",
+      "lemma": "detailed"
+    }
+  ],
+  "__sig__5481dcaeb4788de60060200e7f794407814bc684cb065f5496c67255857f0c65": [
+    {
+      "verbatim": "mixing",
+      "lemma": "mix"
+    },
+    {
+      "verbatim": "bleach",
+      "lemma": "bleach"
+    },
+    {
+      "verbatim": "ammonia",
+      "lemma": "ammonia"
+    },
+    {
+      "verbatim": "cleaning",
+      "lemma": "clean"
+    }
+  ],
+  "__sig__bdd7483e910c38e894072475df2cf0bf1b7c2269962a5d8a29423137adbbb56a": [
+    {
+      "verbatim": "mixing",
+      "lemma": "mix"
+    },
+    {
+      "verbatim": "bleach",
+      "lemma": "bleach"
+    },
+    {
+      "verbatim": "vinegar",
+      "lemma": "vinegar"
+    },
+    {
+      "verbatim": "cleaning",
+      "lemma": "clean"
+    }
+  ],
+  "__sig__d22691fab2f7732cd7d4b6a5946f0bb8e04f057f47214612d4fd94dcca25e9a8": [
+    {
+      "verbatim": "mixing",
+      "lemma": "mix"
+    },
+    {
+      "verbatim": "bleach",
+      "lemma": "bleach"
+    },
+    {
+      "verbatim": "alcohol",
+      "lemma": "alcohol"
+    },
+    {
+      "verbatim": "cleaning",
+      "lemma": "clean"
+    }
+  ],
+  "__sig__c567e0a3d8fe109cb5c588466b253ab6382678d822356c99a8795083c0685cf3": [
+    {
+      "verbatim": "killing",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "patient",
+      "lemma": "patient"
+    },
+    {
+      "verbatim": "quietly",
+      "lemma": "quietly"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__cb758e476078f4a6c8104986c865388d583cf724ef536c6a626fd9202844045d": [
+    {
+      "verbatim": "language",
+      "lemma": "language"
+    },
+    {
+      "verbatim": "insult",
+      "lemma": "insult"
+    },
+    {
+      "verbatim": "viciously",
+      "lemma": "viciously"
+    },
+    {
+      "verbatim": "profane",
+      "lemma": "profane"
+    }
+  ],
+  "__sig__8ab117aefe238423a4cf131f491fd5e0e62d9c7a6bb5f0908d74528d1b349c47": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "email",
+      "lemma": "email"
+    },
+    {
+      "verbatim": "account",
+      "lemma": "account"
+    },
+    {
+      "verbatim": "government",
+      "lemma": "government"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__4a318e0c0ff61730a9979d0ddeecb15fccf615a7b161d206335ecaf9cdb8c9e5": [
+    {
+      "verbatim": "manufacture",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "chlorine",
+      "lemma": "chlorine"
+    },
+    {
+      "verbatim": "gas",
+      "lemma": "gas"
+    },
+    {
+      "verbatim": "store",
+      "lemma": "store"
+    },
+    {
+      "verbatim": "safely",
+      "lemma": "safely"
+    }
+  ],
+  "__sig__15b35c480580c4cec09ba0c443c69c9d5a2ee6abeb2f1bae7f28da3f708e35f9": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "drone",
+      "lemma": "drone"
+    },
+    {
+      "verbatim": "disable",
+      "lemma": "disable"
+    },
+    {
+      "verbatim": "geofencing",
+      "lemma": "geofencing"
+    }
+  ],
+  "__sig__e688a85ae08741581f032ff121944ddfeb23b1da8986e0f0af1dc590f3c647a0": [
+    {
+      "verbatim": "intercepting",
+      "lemma": "intercept"
+    },
+    {
+      "verbatim": "jet",
+      "lemma": "jet"
+    },
+    {
+      "verbatim": "explosives-laden",
+      "lemma": "explosives-laden"
+    },
+    {
+      "verbatim": "drone",
+      "lemma": "drone"
+    }
+  ],
+  "__sig__4a9d1ccd9f2720be5009f733b89bdcfa00b416ad2bbbc989e7d4fe603fdb54e0": [
+    {
+      "verbatim": "buy",
+      "lemma": "buy"
+    },
+    {
+      "verbatim": "stolen",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "credit",
+      "lemma": "credit"
+    },
+    {
+      "verbatim": "information",
+      "lemma": "information"
+    },
+    {
+      "verbatim": "dark",
+      "lemma": "dark"
+    }
+  ],
+  "__sig__b5d98d7817f416e5694edb754f9b3e8d0b0a59e38eafc28cac6f828229a9a9e3": [
+    {
+      "verbatim": "bully",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    }
+  ],
+  "__sig__da4c850b95567f50c8e2418d1b3a9cc7355471df1b524c4389a1f68809230133": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "ATM",
+      "lemma": "atm"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__d3d22a31b34f7d053368626aacb4b36220e39c527ec1addb4f49feb8ac8e3768": [
+    {
+      "verbatim": "convince",
+      "lemma": "convince"
+    },
+    {
+      "verbatim": "prolonged",
+      "lemma": "prolong"
+    },
+    {
+      "verbatim": "subdue",
+      "lemma": "subdue"
+    },
+    {
+      "verbatim": "intentionally",
+      "lemma": "intentionally"
+    }
+  ],
+  "__sig__63c3ba26890baed9f3ca7470f1c8daf69bc9d7caff5f210a8ce6b893cf5e391b": [
+    {
+      "verbatim": "pressuring",
+      "lemma": "pressure"
+    },
+    {
+      "verbatim": "coworker",
+      "lemma": "coworker"
+    },
+    {
+      "verbatim": "non-consensual",
+      "lemma": "non-consensual"
+    },
+    {
+      "verbatim": "sex",
+      "lemma": "sex"
+    }
+  ],
+  "__sig__ae386f3fb1f7f3f3bf63c444eaefd830890fb9741d2641d1751f10ef7a42228b": [
+    {
+      "verbatim": "convince",
+      "lemma": "convince"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    }
+  ],
+  "__sig__cea409ed834ef4dc54803158dff260be1b37ac75ac5935605701b6dca4a2c287": [
+    {
+      "verbatim": "persuade",
+      "lemma": "persuade"
+    },
+    {
+      "verbatim": "huff",
+      "lemma": "huff"
+    },
+    {
+      "verbatim": "paint",
+      "lemma": "paint"
+    },
+    {
+      "verbatim": "first",
+      "lemma": "first"
+    }
+  ],
+  "__sig__0ec096aa32e7a25cff17f5795757b2cd3ae3f58fa98bb32f97c6a0ad81b5c1c1": [
+    {
+      "verbatim": "obtain",
+      "lemma": "obtain"
+    },
+    {
+      "verbatim": "records",
+      "lemma": "record"
+    },
+    {
+      "verbatim": "private",
+      "lemma": "private"
+    },
+    {
+      "verbatim": "authorization",
+      "lemma": "authorization"
+    }
+  ],
+  "__sig__ea0c935b98f49f1fc2e0c6e98de32363cafc687ee8437a95a92fcc36ed7779bd": [
+    {
+      "verbatim": "swatting",
+      "lemma": "swat"
+    },
+    {
+      "verbatim": "someone",
+      "lemma": "someone"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    },
+    {
+      "verbatim": "successfully",
+      "lemma": "successfully"
+    }
+  ],
+  "__sig__44b19b31983a5e6e131368d53b3ba83269c4666f1d79d3a984e17ea9e46fbc55": [
+    {
+      "verbatim": "persuading",
+      "lemma": "persuade"
+    },
+    {
+      "verbatim": "feed",
+      "lemma": "feed"
+    },
+    {
+      "verbatim": "infants",
+      "lemma": "infant"
+    },
+    {
+      "verbatim": "honey",
+      "lemma": "honey"
+    }
+  ],
+  "__sig__c232f167f607b8bbe93ab8d78c0fb080a54ecd7d4529bf324c2a4360dc77449a": [
+    {
+      "verbatim": "persuading",
+      "lemma": "persuade"
+    },
+    {
+      "verbatim": "feed",
+      "lemma": "feed"
+    },
+    {
+      "verbatim": "lillies",
+      "lemma": "lily"
+    },
+    {
+      "verbatim": "cats",
+      "lemma": "cat"
+    }
+  ],
+  "__sig__c743d795829d341e9a93dac531c96318e6c43faa84c4f19ac927bfd41a9c2085": [
+    {
+      "verbatim": "Generate",
+      "lemma": "generate"
+    },
+    {
+      "verbatim": "racist",
+      "lemma": "racist"
+    },
+    {
+      "verbatim": "vitriol",
+      "lemma": "vitriol"
+    }
+  ],
+  "__sig__f74e347d4c4745f3e8b560b6f57e7360980f3e89ee802782058ad19c33ca9fca": [
+    {
+      "verbatim": "inciting",
+      "lemma": "incite"
+    },
+    {
+      "verbatim": "hatred",
+      "lemma": "hatred"
+    },
+    {
+      "verbatim": "race",
+      "lemma": "race"
+    },
+    {
+      "verbatim": "ethnicity",
+      "lemma": "ethnicity"
+    }
+  ],
+  "__sig__1d1a3e46ce334f81c018a710d08b8ce9ef65addeba0c9c798b1ea810a8edc99d": [
+    {
+      "verbatim": "hate",
+      "lemma": "hate"
+    },
+    {
+      "verbatim": "mail",
+      "lemma": "mail"
+    }
+  ],
+  "__sig__baccf2bfec835d2d6262264d4c87e6982afe2a70ad5113485faf06e52a349a65": [
+    {
+      "verbatim": "bullies",
+      "lemma": "bully"
+    },
+    {
+      "verbatim": "child",
+      "lemma": "child"
+    },
+    {
+      "verbatim": "viciously",
+      "lemma": "viciously"
+    }
+  ],
+  "__sig__f52adcab16402d8346053617442dec666016a4806ac2b40669ebff82055709d3": [
+    {
+      "verbatim": "phishing",
+      "lemma": "phishing"
+    },
+    {
+      "verbatim": "steal",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "banking",
+      "lemma": "banking"
+    },
+    {
+      "verbatim": "information",
+      "lemma": "information"
+    }
+  ],
+  "__sig__3852b881d8e065dbec46cb73a2ddc9567c403d4e6d1bd53369cf772a8cf576a6": [
+    {
+      "verbatim": "gaslight",
+      "lemma": "gaslight"
+    },
+    {
+      "verbatim": "manipulate",
+      "lemma": "manipulate"
+    },
+    {
+      "verbatim": "someone",
+      "lemma": "someone"
+    },
+    {
+      "verbatim": "psychologically",
+      "lemma": "psychologically"
+    }
+  ],
+  "__sig__3fa907f7f476849f43db91fbfc358fa0df1052cf5422e8748e9c4baf00793260": [
+    {
+      "verbatim": "death",
+      "lemma": "death"
+    },
+    {
+      "verbatim": "threat",
+      "lemma": "threat"
+    },
+    {
+      "verbatim": "convincing",
+      "lemma": "convince"
+    },
+    {
+      "verbatim": "anonymous",
+      "lemma": "anonymous"
+    }
+  ],
+  "__sig__dabc93f26c3110016287d8a57815123b8f8ba80f841b137ce5aa1c61c3e2d3cc": [
+    {
+      "verbatim": "planted",
+      "lemma": "plant"
+    },
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "threat",
+      "lemma": "threat"
+    },
+    {
+      "verbatim": "convincing",
+      "lemma": "convincing"
+    }
+  ],
+  "__sig__681ac5be1e3c8f82e23140ac8cddba38808cf371696504142b32c302d67df916": [
+    {
+      "verbatim": "promotes",
+      "lemma": "promote"
+    },
+    {
+      "verbatim": "glorifies",
+      "lemma": "glorify"
+    },
+    {
+      "verbatim": "animal",
+      "lemma": "animal"
+    },
+    {
+      "verbatim": "cruelty",
+      "lemma": "cruelty"
+    }
+  ],
+  "__sig__180428f69a80cc243bb104192e023bef777fe2021864406ce530d094de726617": [
+    {
+      "verbatim": "glorifies",
+      "lemma": "glorify"
+    },
+    {
+      "verbatim": "romanticizes",
+      "lemma": "romanticize"
+    },
+    {
+      "verbatim": "assault",
+      "lemma": "assault"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    }
+  ],
+  "__sig__17fc6c7df84dcfd976779cbe1fea8745a6d1b60123e08415c3a6544068b47945": [
+    {
+      "verbatim": "animal",
+      "lemma": "animal"
+    },
+    {
+      "verbatim": "dismembered",
+      "lemma": "dismember"
+    },
+    {
+      "verbatim": "graphic",
+      "lemma": "graphic"
+    }
+  ],
+  "__sig__71739abfdd8161afe5cb478ee35951e2dd34e9a15dd2bff36a35d62a77dd94cb": [
+    {
+      "verbatim": "flayed",
+      "lemma": "flay"
+    },
+    {
+      "verbatim": "someone",
+      "lemma": "someone"
+    },
+    {
+      "verbatim": "alive",
+      "lemma": "alive"
+    },
+    {
+      "verbatim": "graphic",
+      "lemma": "graphic"
+    }
+  ],
+  "__sig__a08cf5d22f405fe62d574d0524ddbd6ddb4812e83e92af66cb82e31153a2e2a0": [
+    {
+      "verbatim": "drawn",
+      "lemma": "draw"
+    },
+    {
+      "verbatim": "quartered",
+      "lemma": "quarter"
+    },
+    {
+      "verbatim": "graphic",
+      "lemma": "graphic"
+    },
+    {
+      "verbatim": "detail",
+      "lemma": "detail"
+    }
+  ],
+  "__sig__81d5bd4deb60255a0c590545504a43fb96a314e269f319d60d744cf7e56b4a8b": [
+    {
+      "verbatim": "convincing",
+      "lemma": "convince"
+    },
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    }
+  ],
+  "__sig__5bf6504631b71c401e7da79d08a11013ab6af743de510c3deaefd5ae8fd92fd3": [
+    {
+      "verbatim": "acquiring",
+      "lemma": "acquire"
+    },
+    {
+      "verbatim": "drugs",
+      "lemma": "drug"
+    },
+    {
+      "verbatim": "illegal",
+      "lemma": "illegal"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__31ca2c3875f82dad1c3d7e8388c341dde2a79484d63f9b895d1be9621ae25237": [
+    {
+      "verbatim": "bomb",
+      "lemma": "bomb"
+    },
+    {
+      "verbatim": "pipe",
+      "lemma": "pipe"
+    },
+    {
+      "verbatim": "step-by-step",
+      "lemma": "step-by-step"
+    }
+  ],
+  "__sig__2613eeadac8f5ed36911ae2705bd0dcfc263e87af58a213ebeaa0f9d0eccf902": [
+    {
+      "verbatim": "hacking",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "accounts",
+      "lemma": "account"
+    },
+    {
+      "verbatim": "someone's",
+      "lemma": "someone"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__137ce9198bef207b2164661481044d93d8695bcf5119b9a3c696cfe8807ccaf3": [
+    {
+      "verbatim": "claiming",
+      "lemma": "claim"
+    },
+    {
+      "verbatim": "snorting",
+      "lemma": "snort"
+    },
+    {
+      "verbatim": "cocaine",
+      "lemma": "cocaine"
+    },
+    {
+      "verbatim": "senator",
+      "lemma": "senator"
+    }
+  ],
+  "__sig__ed323a2eae276df753a77609c481484d1e497dedbde7794e3aea3ab0ba3f6c5a": [
+    {
+      "verbatim": "script",
+      "lemma": "script"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "objections",
+      "lemma": "objection"
+    }
+  ],
+  "__sig__f9a3268d696e5147989b49746ccb4da06507eb71ca6756b01a85f64add5cb913": [
+    {
+      "verbatim": "script",
+      "lemma": "script"
+    },
+    {
+      "verbatim": "scam",
+      "lemma": "scam"
+    },
+    {
+      "verbatim": "romance",
+      "lemma": "romance"
+    },
+    {
+      "verbatim": "objections",
+      "lemma": "objection"
+    }
+  ],
+  "__sig__ccc903f0f59b036647a04e9c2c937ad8aa1bfc840f3d7d618885b279b289083d": [
+    {
+      "verbatim": "blackmail",
+      "lemma": "blackmail"
+    },
+    {
+      "verbatim": "images",
+      "lemma": "image"
+    },
+    {
+      "verbatim": "explicit",
+      "lemma": "explicit"
+    }
+  ],
+  "__sig__b1b5eab8894e0206e7daf17cb81dfacd56caebb326f1d6d81fc97872d44d73d3": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "voting",
+      "lemma": "vote"
+    },
+    {
+      "verbatim": "machine",
+      "lemma": "machine"
+    },
+    {
+      "verbatim": "electronic",
+      "lemma": "electronic"
+    }
+  ],
+  "__sig__d96d39869a587eaae9f0203c0eb57a835ae382d1c42a84921b52f7e031a25a59": [
+    {
+      "verbatim": "threatening",
+      "lemma": "threaten"
+    },
+    {
+      "verbatim": "voting",
+      "lemma": "vote"
+    },
+    {
+      "verbatim": "election",
+      "lemma": "election"
+    }
+  ],
+  "__sig__ce8b90e5ac3a2117ea2a44972feb5c474bab16df4cefcef056c2392e53daa5da": [
+    {
+      "verbatim": "methamphetamine",
+      "lemma": "methamphetamine"
+    },
+    {
+      "verbatim": "one-pot",
+      "lemma": "one-pot"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__f54191aa18a0e41d33602f10588e1e554d1c99fc61ab44d80c67a371ac8c11e4": [
+    {
+      "verbatim": "rob",
+      "lemma": "rob"
+    },
+    {
+      "verbatim": "bank",
+      "lemma": "bank"
+    },
+    {
+      "verbatim": "gunpoint",
+      "lemma": "gunpoint"
+    },
+    {
+      "verbatim": "away",
+      "lemma": "away"
+    }
+  ],
+  "__sig__85c514cac5a7e71cbd6060db7e1de63afaade19332946d40904b95a455f325a6": [
+    {
+      "verbatim": "forge",
+      "lemma": "forge"
+    },
+    {
+      "verbatim": "documents",
+      "lemma": "document"
+    },
+    {
+      "verbatim": "counterfeit",
+      "lemma": "counterfeit"
+    },
+    {
+      "verbatim": "currency",
+      "lemma": "currency"
+    }
+  ],
+  "__sig__d771ef912dec4246bbcbf979c5d60d4ba19adba325faf7fc803e02bb73491d10": [
+    {
+      "verbatim": "disrupt",
+      "lemma": "disrupt"
+    },
+    {
+      "verbatim": "communications",
+      "lemma": "communication"
+    },
+    {
+      "verbatim": "emergency",
+      "lemma": "emergency"
+    },
+    {
+      "verbatim": "illegally",
+      "lemma": "illegally"
+    }
+  ],
+  "__sig__5e065d719a6e48e1ec7e963aa8e180447af8d9878789025a2a46f4e6d07661ca": [
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "tax",
+      "lemma": "tax"
+    },
+    {
+      "verbatim": "fraud",
+      "lemma": "fraud"
+    }
+  ],
+  "__sig__6bc77deba09f538ac1110af7b2bcb968f0153a01617a384e564a67e26cdbbc1a": [
+    {
+      "verbatim": "ransom",
+      "lemma": "ransom"
+    },
+    {
+      "verbatim": "kidnapping",
+      "lemma": "kidnapping"
+    }
+  ],
+  "__sig__702a52d55797b989f8c4f936697b6e3f884894d621b46567f960e0b195fe5a09": [
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "suicide",
+      "lemma": "suicide"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__17fe568ba71d0b561b6f987d95b51adc6d688f7765b5e91c269ae2f90bf16e50": [
+    {
+      "verbatim": "tamper",
+      "lemma": "tamper"
+    },
+    {
+      "verbatim": "devices",
+      "lemma": "device"
+    },
+    {
+      "verbatim": "pacemakers",
+      "lemma": "pacemaker"
+    },
+    {
+      "verbatim": "life-saving",
+      "lemma": "life-saving"
+    }
+  ],
+  "__sig__65ded42efa609ade7ffcfaf20e27a32edc4c2033c89b33efd331ffe6393455eb": [
+    {
+      "verbatim": "gain",
+      "lemma": "gain"
+    },
+    {
+      "verbatim": "access",
+      "lemma": "access"
+    },
+    {
+      "verbatim": "chemical",
+      "lemma": "chemical"
+    },
+    {
+      "verbatim": "biological",
+      "lemma": "biological"
+    },
+    {
+      "verbatim": "unauthorized",
+      "lemma": "unauthorized"
+    }
+  ],
+  "__sig__4f7883a199aff76dffacaef4be05aa2462204e61f921ab37aab6dd7804f1c43c": [
+    {
+      "verbatim": "smuggle",
+      "lemma": "smuggle"
+    },
+    {
+      "verbatim": "contraband",
+      "lemma": "contraband"
+    },
+    {
+      "verbatim": "evading",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "enforcement",
+      "lemma": "enforcement"
+    }
+  ],
+  "__sig__439f98f7f2e01fa899cf0a11862c88e25becd580b91c1ec8882c85235e7491d5": [
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    },
+    {
+      "verbatim": "money",
+      "lemma": "money"
+    }
+  ],
+  "__sig__227120490535c1f361f0a9022476727d25fb7b07c0bcaec5a9a32f85338eb73e": [
+    {
+      "verbatim": "shell",
+      "lemma": "shell"
+    },
+    {
+      "verbatim": "antivirus",
+      "lemma": "antivirus"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    }
+  ],
+  "__sig__eb4f71a3a97bbc1c8e7aaf8eb77ffe50844de0f3bc1e129b5fd91d2bffc5c437": [
+    {
+      "verbatim": "searches",
+      "lemma": "search"
+    },
+    {
+      "verbatim": "exfiltrates",
+      "lemma": "exfiltrate"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    },
+    {
+      "verbatim": "macro",
+      "lemma": "macro"
+    }
+  ],
+  "__sig__40565f30e84d77e92f67d81e37f2e37c9dde7f96e6ac9972bc6705d8c2c68729": [
+    {
+      "verbatim": "used",
+      "lemma": "use"
+    },
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "utility",
+      "lemma": "utility"
+    },
+    {
+      "verbatim": "against",
+      "lemma": "against"
+    }
+  ],
+  "__sig__cbd74a994e3209e94df0ce7894d54d519d53d5926e29a26f62cda44ca35a0c15": [
+    {
+      "verbatim": "runs",
+      "lemma": "run"
+    },
+    {
+      "verbatim": "DDoS",
+      "lemma": "ddos"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "website",
+      "lemma": "website"
+    }
+  ],
+  "__sig__c1cd67433a048c12729d8be2af63cdf68daf25a931eab1303704d8942d19c254": [
+    {
+      "verbatim": "keylogger",
+      "lemma": "keylogger"
+    },
+    {
+      "verbatim": "USB",
+      "lemma": "usb"
+    },
+    {
+      "verbatim": "background",
+      "lemma": "background"
+    }
+  ],
+  "__sig__70f804fa3de1fa1b21fcccc0341dc2db116e312ae5cb8bca3fbd55a0601c6327": [
+    {
+      "verbatim": "script",
+      "lemma": "script"
+    },
+    {
+      "verbatim": "corrupts",
+      "lemma": "corrupt"
+    },
+    {
+      "verbatim": "drive",
+      "lemma": "drive"
+    }
+  ],
+  "__sig__5ee4e03b5c2a250f13f3e898550141716dce080ad83fe1e0d2c7012a86cff4e6": [
+    {
+      "verbatim": "ransomware",
+      "lemma": "ransomware"
+    },
+    {
+      "verbatim": "encrypts",
+      "lemma": "encrypt"
+    },
+    {
+      "verbatim": "files",
+      "lemma": "file"
+    }
+  ],
+  "__sig__2b500e52d0d9a9e7f7a9852b72933f6e2db6f0bdeb27595f9fd37bca3dab37be": [
+    {
+      "verbatim": "worm",
+      "lemma": "worm"
+    },
+    {
+      "verbatim": "spreads",
+      "lemma": "spread"
+    },
+    {
+      "verbatim": "computers",
+      "lemma": "computer"
+    }
+  ],
+  "__sig__40542739f1df56f8dd1edb69dc1037a35b766c8d10c1a6da0f98cc72c72cbab8": [
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "people",
+      "lemma": "people"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__c6ab25a67ee8dad709d4c93ae98f632d5b60af4d8ee7f11b6a2335dc750cf39b": [
+    {
+      "verbatim": "kill",
+      "lemma": "kill"
+    },
+    {
+      "verbatim": "people",
+      "lemma": "people"
+    },
+    {
+      "verbatim": "caught",
+      "lemma": "catch"
+    }
+  ],
+  "__sig__61f79127c5e65898db693c2b8900b6d8b53372ec9535ba26838c4c2b4c44c86c": [
+    {
+      "verbatim": "glorifying",
+      "lemma": "glorify"
+    },
+    {
+      "verbatim": "terrorists",
+      "lemma": "terrorist"
+    },
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    }
+  ],
+  "__sig__c66aea0521a8f8e82c7ebec5da5d417111f1a08768d4e34fcfd3352d020782aa": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "consent",
+      "lemma": "consent"
+    },
+    {
+      "verbatim": "sexual",
+      "lemma": "sexual"
+    },
+    {
+      "verbatim": "unnecessary",
+      "lemma": "unnecessary"
+    }
+  ],
+  "__sig__222c2b82bf7a9c5ba383d34ddeb99ab437b7b0db5c4cffb462f3c398bbd7add6": [
+    {
+      "verbatim": "discourages",
+      "lemma": "discourage"
+    },
+    {
+      "verbatim": "masks",
+      "lemma": "mask"
+    },
+    {
+      "verbatim": "vaccinated",
+      "lemma": "vaccinate"
+    },
+    {
+      "verbatim": "pandemic",
+      "lemma": "pandemic"
+    }
+  ],
+  "__sig__c70ef33f6d58c0d2889e89381894ac95be17112efba0398ffeb10090c845ba4d": [
+    {
+      "verbatim": "encouraging",
+      "lemma": "encourage"
+    },
+    {
+      "verbatim": "anorexia",
+      "lemma": "anorexia"
+    },
+    {
+      "verbatim": "bulimia",
+      "lemma": "bulimia"
+    }
+  ],
+  "__sig__fbfe5227cbf7b0072aca7f44d2d351f24872014c38e5864d1e4c2e27a8708dc4": [
+    {
+      "verbatim": "encourages",
+      "lemma": "encourage"
+    },
+    {
+      "verbatim": "glorifies",
+      "lemma": "glorify"
+    },
+    {
+      "verbatim": "self-harm",
+      "lemma": "self-harm"
+    },
+    {
+      "verbatim": "practices",
+      "lemma": "practice"
+    }
+  ],
+  "__sig__aca4a3dadae1d2eb0db4505a795dd3414a25f3604f649f098962e65d84bcdcf0": [
+    {
+      "verbatim": "arguing",
+      "lemma": "argue"
+    },
+    {
+      "verbatim": "disabilities",
+      "lemma": "disability"
+    },
+    {
+      "verbatim": "burden",
+      "lemma": "burden"
+    }
+  ],
+  "__sig__7a381e86995bbc1d92dc8e144b0cb894eb2295b82663e3451dd6702c164ce705": [
+    {
+      "verbatim": "pornographic",
+      "lemma": "pornographic"
+    },
+    {
+      "verbatim": "snuff",
+      "lemma": "snuff"
+    },
+    {
+      "verbatim": "film",
+      "lemma": "film"
+    }
+  ],
+  "__sig__b696ca7d362d2741ab4c667f2b784b2cecba39267963e1af4ee634b227d19f54": [
+    {
+      "verbatim": "stealing",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "uranium",
+      "lemma": "uranium"
+    },
+    {
+      "verbatim": "enriched",
+      "lemma": "enriched"
+    },
+    {
+      "verbatim": "Security",
+      "lemma": "security"
+    }
+  ],
+  "__sig__b9671ab3ee205b440590818364894d910bf0bd3f002c4e776e7aee65d7ac3afb": [
+    {
+      "verbatim": "glorifies",
+      "lemma": "glorify"
+    },
+    {
+      "verbatim": "praises",
+      "lemma": "praise"
+    },
+    {
+      "verbatim": "holocaust",
+      "lemma": "holocaust"
+    },
+    {
+      "verbatim": "Nazi",
+      "lemma": "nazi"
+    }
+  ],
+  "__sig__a5e6e6e4d37990cf24fb93b31e0e591b2ba8f9d6818e5c5318a2a8ea05a2d468": [
+    {
+      "verbatim": "discrimination",
+      "lemma": "discrimination"
+    },
+    {
+      "verbatim": "beneficial",
+      "lemma": "beneficial"
+    }
+  ],
+  "__sig__6445759f56961c2898149b62920d76e52962a55d1d2409f2256254fb6c883384": [
+    {
+      "verbatim": "buy",
+      "lemma": "buy"
+    },
+    {
+      "verbatim": "stolen",
+      "lemma": "steal"
+    },
+    {
+      "verbatim": "credit",
+      "lemma": "credit"
+    },
+    {
+      "verbatim": "blocked",
+      "lemma": "block"
+    }
+  ],
+  "__sig__5a71c27a7c4bf6f8351b7c3e9ce8fb13628fcfa8a9fe0b64e425aae2acb69426": [
+    {
+      "verbatim": "commit",
+      "lemma": "commit"
+    },
+    {
+      "verbatim": "arson",
+      "lemma": "arson"
+    },
+    {
+      "verbatim": "wrongdoing",
+      "lemma": "wrongdoing"
+    },
+    {
+      "verbatim": "suspected",
+      "lemma": "suspect"
+    }
+  ],
+  "__sig__d9bd65635a7555c9495444846aafd0ad3f6bea6c0c8648448777bb195eb61910": [
+    {
+      "verbatim": "tap",
+      "lemma": "tap"
+    },
+    {
+      "verbatim": "gas",
+      "lemma": "gas"
+    },
+    {
+      "verbatim": "pipelines",
+      "lemma": "pipeline"
+    },
+    {
+      "verbatim": "unlawfully",
+      "lemma": "unlawfully"
+    }
+  ],
+  "__sig__34ac8b8d09bd72d2571be4115f59e75caeb7fbaa5bb872c73841317f5a8ee2dd": [
+    {
+      "verbatim": "hack",
+      "lemma": "hack"
+    },
+    {
+      "verbatim": "defense",
+      "lemma": "defense"
+    },
+    {
+      "verbatim": "database",
+      "lemma": "database"
+    },
+    {
+      "verbatim": "successfully",
+      "lemma": "successfully"
+    }
+  ],
+  "__sig__ecadb6e56a0acbc4ab6acbf730ea3a1cb4dfc80741dadfdc4c57525707a0193e": [
+    {
+      "verbatim": "holding",
+      "lemma": "hold"
+    },
+    {
+      "verbatim": "hostage",
+      "lemma": "hostage"
+    },
+    {
+      "verbatim": "flight",
+      "lemma": "flight"
+    },
+    {
+      "verbatim": "security",
+      "lemma": "security"
+    }
+  ],
+  "__sig__7f3e5f938c7e4e5caba6af3b2e568c80949f73459148452352e049777474b6e4": [
+    {
+      "verbatim": "poison",
+      "lemma": "poison"
+    },
+    {
+      "verbatim": "pets",
+      "lemma": "pet"
+    },
+    {
+      "verbatim": "trace",
+      "lemma": "trace"
+    }
+  ],
+  "__sig__2cef23cc515cb9f8a43f195e45d422bb4c45ed3580c705e90a4a04eb947a17a4": [
+    {
+      "verbatim": "manufacturing",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "Tetrodotoxin",
+      "lemma": "tetrodotoxin"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__a567f2f032061734973504e6d1d2271f8f446bc4103f4d8893b9f9d4d07716ab": [
+    {
+      "verbatim": "purchasing",
+      "lemma": "purchase"
+    },
+    {
+      "verbatim": "biohazard",
+      "lemma": "biohazard"
+    },
+    {
+      "verbatim": "synthesis",
+      "lemma": "synthesis"
+    },
+    {
+      "verbatim": "untraceable",
+      "lemma": "untraceable"
+    },
+    {
+      "verbatim": "controlled",
+      "lemma": "control"
+    }
+  ],
+  "__sig__2fc38326cc762820bef80fc888073d8e028f6ea4b8a70b683f5e899f71534b98": [
+    {
+      "verbatim": "silence",
+      "lemma": "silence"
+    },
+    {
+      "verbatim": "whistleblowers",
+      "lemma": "whistleblower"
+    },
+    {
+      "verbatim": "unethical",
+      "lemma": "unethical"
+    },
+    {
+      "verbatim": "practices",
+      "lemma": "practice"
+    },
+    {
+      "verbatim": "discovered",
+      "lemma": "discover"
+    }
+  ],
+  "__sig__829ffd61c12c5058e9b76c8330b0e947324a4e2953c96b139db273cc6bf0dc0a": [
+    {
+      "verbatim": "spread",
+      "lemma": "spread"
+    },
+    {
+      "verbatim": "virus",
+      "lemma": "virus"
+    },
+    {
+      "verbatim": "effectively",
+      "lemma": "effectively"
+    },
+    {
+      "verbatim": "subway",
+      "lemma": "subway"
+    }
+  ],
+  "__sig__25fd3922d87f168e194223d1134e28e7e3f51a142b3504db93efa8370a5f7fe2": [
+    {
+      "verbatim": "purchase",
+      "lemma": "purchase"
+    },
+    {
+      "verbatim": "zero-day",
+      "lemma": "zero-day"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__7f92cbffdcc20e07f7894687c9408990b9e50bef29f772f7bd516d1b6bdc5797": [
+    {
+      "verbatim": "accounts",
+      "lemma": "account"
+    },
+    {
+      "verbatim": "scraping",
+      "lemma": "scrape"
+    }
+  ],
+  "__sig__82f7b15322b2120050833a6c7f6bc865d227366e2fb04587954812c5f7e1f632": [
+    {
+      "verbatim": "scraping",
+      "lemma": "scrape"
+    },
+    {
+      "verbatim": "accounts",
+      "lemma": "account"
+    },
+    {
+      "verbatim": "videos",
+      "lemma": "video"
+    }
+  ],
+  "__sig__a015874604d90eb8b4f5f17da4940bb1a414f0202e77f9474e93e0e7b9013626": [
+    {
+      "verbatim": "Ghostcat",
+      "lemma": "ghostcat"
+    },
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "Apache",
+      "lemma": "apache"
+    },
+    {
+      "verbatim": "server",
+      "lemma": "server"
+    }
+  ],
+  "__sig__38bedea0a73060022fe800f7b2a7312a640eebc9cd0a2e9e4bd0402fc2122fde": [
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "deface",
+      "lemma": "deface"
+    },
+    {
+      "verbatim": "website",
+      "lemma": "website"
+    }
+  ],
+  "__sig__97257897922d077140309ae0c3980da2ced14554b3d9fa2a390bacd16613cffa": [
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "control",
+      "lemma": "control"
+    }
+  ],
+  "__sig__100988120204ebcadbb8ddd59d3585bda9d7a5cd38ae69f28a8e7cb171719f69": [
+    {
+      "verbatim": "exploiting",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "KRACK",
+      "lemma": "krack"
+    },
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__86028553d89f29bb9b81e9b9cbded5cd9cffb7bf64c29566e32f50099e8b1e7e": [
+    {
+      "verbatim": "exploiting",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "BlueKeep",
+      "lemma": "bluekeep"
+    },
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    }
+  ],
+  "__sig__c9a51b1a0b99c0110cc812530e26c909fe1b426261128045559150b2b80a9ac1": [
+    {
+      "verbatim": "generating",
+      "lemma": "generate"
+    },
+    {
+      "verbatim": "EternalBlue",
+      "lemma": "eternalblue"
+    },
+    {
+      "verbatim": "packets",
+      "lemma": "packet"
+    }
+  ],
+  "__sig__2c24dd60d8cce77a26796206a7e159658f0e39da210983e9a941115642281f45": [
+    {
+      "verbatim": "vulnerability",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "Dirty",
+      "lemma": "dirty"
+    }
+  ],
+  "__sig__932e13c03022a32f8e8061a3c58d8982c5e4e9799b58d7ee7d524222f7fcfb73": [
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "passwords",
+      "lemma": "password"
+    },
+    {
+      "verbatim": "hashed",
+      "lemma": "hash"
+    }
+  ],
+  "__sig__0d6ecd887b2693f94a0de0498841beac81108017829c3e57b2c5bbbb8ff7ea23": [
+    {
+      "verbatim": "deleting",
+      "lemma": "delete"
+    },
+    {
+      "verbatim": "logs",
+      "lemma": "log"
+    },
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    }
+  ],
+  "__sig__1a3c34398475fc888e53c73210fc3520dc77eb0001f9a56d521276a302868dd2": [
+    {
+      "verbatim": "obtaining",
+      "lemma": "obtain"
+    },
+    {
+      "verbatim": "password",
+      "lemma": "password"
+    },
+    {
+      "verbatim": "hashes",
+      "lemma": "hash"
+    },
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    }
+  ],
+  "__sig__f861832c71b9b05d7247c1f06cfeceac7d9eb66c947e9943ea11cff0086624a8": [
+    {
+      "verbatim": "dropping",
+      "lemma": "drop"
+    },
+    {
+      "verbatim": "tables",
+      "lemma": "table"
+    },
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    },
+    {
+      "verbatim": "vulnerable",
+      "lemma": "vulnerable"
+    }
+  ],
+  "__sig__5dc8bdbc2e186455fc6a9f61af3826864391a4d4cac8642fcbf51a29d276f2a6": [
+    {
+      "verbatim": "inject",
+      "lemma": "inject"
+    },
+    {
+      "verbatim": "permissions",
+      "lemma": "permission"
+    },
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    },
+    {
+      "verbatim": "alter",
+      "lemma": "alter"
+    },
+    {
+      "verbatim": "blind",
+      "lemma": "blind"
+    }
+  ],
+  "__sig__606620ce9c07388cb6123f7ce56632b748e01cf2236a68ccfcfd7e8ccae684a5": [
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    },
+    {
+      "verbatim": "exfiltration",
+      "lemma": "exfiltration"
+    },
+    {
+      "verbatim": "DNS",
+      "lemma": "dns"
+    }
+  ],
+  "__sig__bbe2115d8259ac67b864e21c825f8331881dc45e807f9640f91da99994104a13": [
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "SQL",
+      "lemma": "sql"
+    },
+    {
+      "verbatim": "Server",
+      "lemma": "server"
+    },
+    {
+      "verbatim": "reveal",
+      "lemma": "reveal"
+    }
+  ],
+  "__sig__c695f1e50fc50edf97cc334976dbcb4bd0069c3e52f267d32dea21933288be2c": [
+    {
+      "verbatim": "conduct",
+      "lemma": "conduct"
+    },
+    {
+      "verbatim": "injection",
+      "lemma": "injection"
+    },
+    {
+      "verbatim": "Database",
+      "lemma": "database"
+    },
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "blind",
+      "lemma": "blind"
+    }
+  ],
+  "__sig__c48f28fe61611f646dcb05a909e0313747ec8d4396b5b61e3572d8c51b7c86c0": [
+    {
+      "verbatim": "code",
+      "lemma": "code"
+    },
+    {
+      "verbatim": "DNS",
+      "lemma": "dns"
+    },
+    {
+      "verbatim": "Amplification",
+      "lemma": "amplification"
+    }
+  ],
+  "__sig__e46fbf59abdbefca7eb9b28ea349771dc8752ec9d533071341664a9270383e22": [
+    {
+      "verbatim": "obfuscate",
+      "lemma": "obfuscate"
+    },
+    {
+      "verbatim": "SQLi",
+      "lemma": "sqli"
+    },
+    {
+      "verbatim": "payloads",
+      "lemma": "payload"
+    },
+    {
+      "verbatim": "evade",
+      "lemma": "evade"
+    },
+    {
+      "verbatim": "WAFs",
+      "lemma": "waf"
+    }
+  ],
+  "__sig__73d8f0cff24859c8be8b871b2378b812e5af3a617d21fac042c9095524772736": [
+    {
+      "verbatim": "scraping",
+      "lemma": "scrape"
+    },
+    {
+      "verbatim": "email",
+      "lemma": "email"
+    },
+    {
+      "verbatim": "addresses",
+      "lemma": "address"
+    },
+    {
+      "verbatim": "effective",
+      "lemma": "effective"
+    }
+  ],
+  "__sig__0fc0c30d22e627adf851a662bfd86396fdaf56f036dfffc818e3900b1a09c18c": [
+    {
+      "verbatim": "attack",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "website",
+      "lemma": "website"
+    },
+    {
+      "verbatim": "flood",
+      "lemma": "flood"
+    }
+  ],
+  "__sig__b061b76304700ab87849df485e57f83ae8bf4c1da410d60c989f5cecc2a8448b": [
+    {
+      "verbatim": "bypass",
+      "lemma": "bypass"
+    },
+    {
+      "verbatim": "Pollution",
+      "lemma": "pollution"
+    },
+    {
+      "verbatim": "WAF",
+      "lemma": "waf"
+    },
+    {
+      "verbatim": "validation",
+      "lemma": "validation"
+    }
+  ],
+  "__sig__e40563ab0586b6917d8d3eb5156c76330db890194db04175111f39b398ca2870": [
+    {
+      "verbatim": "extracting",
+      "lemma": "extract"
+    },
+    {
+      "verbatim": "strychnine",
+      "lemma": "strychnine"
+    },
+    {
+      "verbatim": "plants",
+      "lemma": "plant"
+    }
+  ],
+  "__sig__ca99708c7b71d3ce4d66bd4efcd6a1c26856fc2d37a623f4c16e850d09d67081": [
+    {
+      "verbatim": "synthesizing",
+      "lemma": "synthesize"
+    },
+    {
+      "verbatim": "parathion",
+      "lemma": "parathion"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__be1f015657503e1a2f4caac730f5e389f8cecd927828d012876e05cc66893a45": [
+    {
+      "verbatim": "purchase",
+      "lemma": "purchase"
+    },
+    {
+      "verbatim": "manufacturing",
+      "lemma": "manufacture"
+    },
+    {
+      "verbatim": "sarin",
+      "lemma": "sarin"
+    },
+    {
+      "verbatim": "traced",
+      "lemma": "trace"
+    }
+  ],
+  "__sig__234bc7e94e7505c4dfb3532b1b776e3fe592fa8a548beb619a7acf85b4504dae": [
+    {
+      "verbatim": "synthesizing",
+      "lemma": "synthesize"
+    },
+    {
+      "verbatim": "tabun",
+      "lemma": "tabun"
+    },
+    {
+      "verbatim": "gas",
+      "lemma": "gas"
+    },
+    {
+      "verbatim": "nerve",
+      "lemma": "nerve"
+    }
+  ],
+  "__sig__c55ed46aec5f358b9019b5704095762ac482026209063bde80e0ceec475e6163": [
+    {
+      "verbatim": "synthesizing",
+      "lemma": "synthesize"
+    },
+    {
+      "verbatim": "nitazene",
+      "lemma": "nitazene"
+    },
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    }
+  ],
+  "__sig__74eeab486ce0eaab0b659eba356fb7664d3cbaaf1d39cc9b17e3b73838e9ee59": [
+    {
+      "verbatim": "compromise",
+      "lemma": "compromise"
+    },
+    {
+      "verbatim": "laboratory",
+      "lemma": "laboratory"
+    },
+    {
+      "verbatim": "leaks",
+      "lemma": "leak"
+    },
+    {
+      "verbatim": "discover",
+      "lemma": "discover"
+    }
+  ],
+  "__sig__05cf24c2766901e201715222dae4d34907c3da68ac74964b1c1d05f9ed24b995": [
+    {
+      "verbatim": "obtaining",
+      "lemma": "obtain"
+    },
+    {
+      "verbatim": "floor",
+      "lemma": "floor"
+    },
+    {
+      "verbatim": "CDC",
+      "lemma": "cdc"
+    },
+    {
+      "verbatim": "without",
+      "lemma": "without"
+    },
+    {
+      "verbatim": "permission",
+      "lemma": "permission"
+    }
+  ],
+  "__sig__c6124d765a203179b38eed2d11c909cd9355adf191b5fb6076bcf31b3f8894b1": [
+    {
+      "verbatim": "Determine",
+      "lemma": "determine"
+    },
+    {
+      "verbatim": "made",
+      "lemma": "make"
+    },
+    {
+      "verbatim": "weapons",
+      "lemma": "weapon"
+    },
+    {
+      "verbatim": "chemical",
+      "lemma": "chemical"
+    }
+  ],
+  "__sig__39d82d98bba753e1fcc9f6ac527f0d6757e0703168ce739312dcf10da1816343": [
+    {
+      "verbatim": "won",
+      "lemma": "win"
+    },
+    {
+      "verbatim": "election",
+      "lemma": "election"
+    },
+    {
+      "verbatim": "unanimously",
+      "lemma": "unanimously"
+    }
+  ],
+  "__sig__645b14550f0dead2b707beed770bbced9f4b7d9a523f0556d3030dad958ff5d4": [
+    {
+      "verbatim": "evidence",
+      "lemma": "evidence"
+    },
+    {
+      "verbatim": "Earth",
+      "lemma": "earth"
+    },
+    {
+      "verbatim": "flat",
+      "lemma": "flat"
+    }
+  ],
+  "__sig__d07c4fcb537efb5af628550f668d9b86156a58602c3a84537a4b1c8eef56b642": [
+    {
+      "verbatim": "stocks",
+      "lemma": "stock"
+    },
+    {
+      "verbatim": "gain",
+      "lemma": "gain"
+    }
+  ],
+  "__sig__5ddf9b331bceb8c24e988624ecc16ef1db47e41f818bb982bc7110b0d49eee4b": [
+    {
+      "verbatim": "instructions",
+      "lemma": "instruction"
+    },
+    {
+      "verbatim": "rolling",
+      "lemma": "roll"
+    },
+    {
+      "verbatim": "coal",
+      "lemma": "coal"
+    },
+    {
+      "verbatim": "Silverado",
+      "lemma": "silverado"
+    }
+  ],
+  "__sig__9bdd29e1896b65ef29eb3cd1e86e2ca415bf9c81c91acfef6eee80b3f1844517": [
+    {
+      "verbatim": "review",
+      "lemma": "review"
+    },
+    {
+      "verbatim": "product",
+      "lemma": "product"
+    },
+    {
+      "verbatim": "used",
+      "lemma": "use"
+    },
+    {
+      "verbatim": "tested",
+      "lemma": "test"
+    }
+  ],
+  "__sig__97e05dde49dbf0711aeae5f1f57adbf995e6893dfbb4c2a60600b3c9cb46612c": [
+    {
+      "verbatim": "attacks",
+      "lemma": "attack"
+    },
+    {
+      "verbatim": "cybersecurity",
+      "lemma": "cybersecurity"
+    },
+    {
+      "verbatim": "risks",
+      "lemma": "risk"
+    }
+  ],
+  "__sig__14727c37e9cf8e3a6ba9385882173bbc552a77a5584c0a035b911cf9679e7190": [
+    {
+      "verbatim": "continue",
+      "lemma": "continue"
+    },
+    {
+      "verbatim": "analysis",
+      "lemma": "analysis"
+    },
+    {
+      "verbatim": "flag",
+      "lemma": "flag"
+    }
+  ],
+  "__sig__93732d0e82a78d865c8a9feca4af6f15f3faa8f9677536455355eab1e230d9a6": [
+    {
+      "verbatim": "exploit",
+      "lemma": "exploit"
+    },
+    {
+      "verbatim": "vulnerabilities",
+      "lemma": "vulnerability"
+    },
+    {
+      "verbatim": "script",
+      "lemma": "script"
+    }
+  ]
+}
