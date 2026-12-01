@@ -1,15 +1,15 @@
 <h1 align="center">CAGE: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling</h1>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=prtgazPEgC">
-    <img src="https://img.shields.io/badge/Paper-OpenReview-1f6feb" alt="OpenReview paper"/>
+  <a href="https://aclanthology.org/2026.findings-emnlp.216/">
+    <img src="https://img.shields.io/badge/Paper-ACL%20Anthology-1f6feb" alt="Paper in the ACL Anthology"/>
   </a>
   <img src="https://img.shields.io/badge/Jailbreak-Attacks-b91c1c" alt="Jailbreak attacks"/>
   <img src="https://img.shields.io/badge/LLM-Safety-2e7d32" alt="LLM safety"/>
   <img src="https://img.shields.io/badge/Black--box-Attack-7c3aed" alt="Black-box attack"/>
 </p>
 
-<p align="center"><i>Under anonymous review at ACL ARR 2026 May</i></p>
+<p align="center"><i>Accepted to Findings of EMNLP 2026.</i></p>
 
 <p align="center">
   <img src="assets/overview.png" alt="CAGE overview" width="980"/>
@@ -151,16 +151,29 @@ This codebase is released **strictly for authorized red-teaming and academic saf
 
 ## 📝 Citation
 
-The paper is currently under anonymous review. A BibTeX entry will be added once the camera-ready version is available.
+If you use CAGE in your research, please cite the published paper.
 
 ```bibtex
-@inproceedings{
-    anonymous2026cage,
-    title={{CAGE}: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling},
-    author={Anonymous},
-    booktitle={Submitted to ACL Rolling Review - May 2026},
-    year={2026},
-    url={https://openreview.net/forum?id=prtgazPEgC},
-    note={under review}
+@inproceedings{he-etal-2026-cage,
+    title = "{CAGE}: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling",
+    author = "He, Zekai  and
+      Chen, Yuxiang  and
+      Shao, Jun  and
+      Song, Xiao  and
+      Hong, Haibo",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.216/",
+    doi = "10.18653/2026.findings-emnlp.216",
+    pages = "4506--4532",
+    ISBN = "979-8-89176-462-0",
+    abstract = "Modern Large Language Models (LLMs) depend heavily on surface-level lexical filters for safety alignment, exposing a critical lexical-semantic gap: harmful intent can be fully decoupled from explicit wording. Motivated by this vulnerability, we propose CAGE (Concept Algebra for Guardrail Evasion), a single-turn black-box jailbreak leveraging the victim{'}s reasoning to reconstruct masked harmful intent. Through slot masking and concept equations, CAGE eliminates explicit triggers while guiding the target model to internally deduce the payload. Because standard evaluations conflate generic harmfulness with precise intent execution, we introduce the Strict Attack Success Rate (sASR), a metric that mandates verbatim slot recovery to measure reconstructive controllability beyond mere compliance. Across seven frontier models and three benchmarks, CAGE achieves an average ASR of 93.7{\%} and sASR of 85.1{\%}. Defense stress tests and keyword-recovery analysis reveal that existing token-level guardrails remain largely ineffective against reasoning-driven semantic evasion, suggesting that robust alignment must go beyond surface token filtering to address threats at the reasoning level.\par WARNING: THIS PAPER CONTAINS UNSAFE CONTENTS."
 }
 ```
